@@ -1,0 +1,8 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<OSDM_Design class="oracle.dbtools.crest.model.design.Design" name="cust_orders" id="76BC34BB-9796-2DA4-A17F-6E64BA6B3EB5" version="3.5">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-04-08 04:40:41 UTC</createdTime>
+<ownerDesignName>cust_orders</ownerDesignName>
+<capitalNames>false</capitalNames>
+<designId>76BC34BB-9796-2DA4-A17F-6E64BA6B3EB5</designId>
+</OSDM_Design>
