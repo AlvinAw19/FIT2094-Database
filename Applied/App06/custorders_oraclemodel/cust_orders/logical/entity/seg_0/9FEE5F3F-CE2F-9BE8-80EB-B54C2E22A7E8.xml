@@ -28,6 +28,26 @@
 <dataTypePrecision>7</dataTypePrecision>
 <ownDataTypeParameters>,7,</ownDataTypeParameters>
 </Attribute>
+<Attribute name="class_level" id="9341288F-4D0C-3660-67A4-E7FD5027BA44">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-04-08 05:12:13 UTC</createdTime>
+<commentInRDBMS><![CDATA[customer level, G-Gold, S-Silver, B-Bronze]]></commentInRDBMS>
+<ownerDesignName>cust_orders</ownerDesignName>
+<engineerTo>
+<item key="42C91878-2AD5-AC81-25A8-4B34B8EBB6DC" value="true"/>
+</engineerTo>
+<constraintName>chk_custlevel</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>1</dataTypeSize>
+<listOfValues>
+<valueDef value="B" description="Bronze"/>
+<valueDef value="G" description="Gold"/>
+<valueDef value="S" description="Silver"/>
+</listOfValues>
+<ownDataTypeParameters>1,,</ownDataTypeParameters>
+</Attribute>
 </attributes>
 <identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
 <identifier id="212D388A-71E0-54ED-0664-5D8B5D1E37FC" name="CUSTOMER PK">

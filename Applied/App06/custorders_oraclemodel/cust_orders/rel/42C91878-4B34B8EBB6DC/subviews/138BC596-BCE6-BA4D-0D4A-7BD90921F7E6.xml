@@ -13,4 +13,25 @@
 <diagramColor>-1</diagramColor>
 <display>false</display>
 <notation>1</notation>
+<objectViews>
+<OView class="oracle.dbtools.crest.swingui.relational.TVTable" oid="5EFF31BC-1D19-111D-5D18-9F580D479F94" otype="Table" vid="920D27C7-4408-731F-44B0-DD429A0BE770">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="307" y="169" width="170" height="111"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.relational.TVTable" oid="EB38EAA4-A5F6-6F3D-4BA4-5808755B88A0" otype="Table" vid="6A049C0D-B517-05D1-244B-3B5C814D71AB">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="21" y="165" width="170" height="110"/>
+</OView>
+</objectViews>
+<connectors>
+<Connector class="oracle.dbtools.crest.swingui.relational.TVFKRelation" oid="8799E8E1-4CF5-AEAE-56E4-D694BB226980" otype="FKIndexAssociation" vid_source="6A049C0D-B517-05D1-244B-3B5C814D71AB" vid_target="920D27C7-4408-731F-44B0-DD429A0BE770">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="191" y="222"/>
+<point x="307" y="222"/>
+</points>
+</Connector>
+</connectors>
 </Diagram>

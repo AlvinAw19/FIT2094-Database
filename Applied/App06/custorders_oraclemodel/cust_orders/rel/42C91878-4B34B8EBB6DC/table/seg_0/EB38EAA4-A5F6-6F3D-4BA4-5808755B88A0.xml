@@ -1,0 +1,57 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="EB38EAA4-A5F6-6F3D-4BA4-5808755B88A0" name="CUSTOMER">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-04-08 05:21:42 UTC</createdTime>
+<generatorID>9FEE5F3F-CE2F-9BE8-80EB-B54C2E22A7E8</generatorID>
+<ownerDesignName>cust_orders</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="cust_no" id="38978DBF-C17F-8D99-F61E-E974C25CFCA0">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-04-08 05:21:42 UTC</createdTime>
+<generatorID>C1553202-C7FD-E85D-A03F-58F4F0BA77CF</generatorID>
+<ownerDesignName>cust_orders</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,7,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="class_level" id="0F1F14BD-1400-D37F-087D-30B950641DC9">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-04-08 05:21:42 UTC</createdTime>
+<commentInRDBMS><![CDATA[customer level, G-Gold, S-Silver, B-Bronze]]></commentInRDBMS>
+<generatorID>9341288F-4D0C-3660-67A4-E7FD5027BA44</generatorID>
+<ownerDesignName>cust_orders</ownerDesignName>
+<constraintName>chk_custlevel</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>1</dataTypeSize>
+<listOfValues>
+<valueDef value="B" description="Bronze"/>
+<valueDef value="G" description="Gold"/>
+<valueDef value="S" description="Silver"/>
+</listOfValues>
+<ownDataTypeParameters>1,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="B69D53A7-34C8-0F24-A187-C744473233BA" name="CUSTOMER_PK">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-04-08 05:21:42 UTC</createdTime>
+<generatorID>212D388A-71E0-54ED-0664-5D8B5D1E37FC</generatorID>
+<ownerDesignName>cust_orders</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="38978DBF-C17F-8D99-F61E-E974C25CFCA0"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>
