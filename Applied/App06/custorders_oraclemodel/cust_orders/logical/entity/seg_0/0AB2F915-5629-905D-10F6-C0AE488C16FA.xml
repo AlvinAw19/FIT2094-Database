@@ -18,6 +18,7 @@
 <Attribute name="order_no" id="25BEE034-C4E6-A013-B067-BB60356112C7">
 <createdBy>Alvin Aw</createdBy>
 <createdTime>2025-04-08 05:03:22 UTC</createdTime>
+<commentInRDBMS><![CDATA[order number]]></commentInRDBMS>
 <ownerDesignName>cust_orders</ownerDesignName>
 <engineerTo>
 <item key="42C91878-2AD5-AC81-25A8-4B34B8EBB6DC" value="true"/>
@@ -31,6 +32,7 @@
 <Attribute name="order_date" id="6BEBEF2E-DE05-7268-2993-67607DC74F25">
 <createdBy>Alvin Aw</createdBy>
 <createdTime>2025-04-08 05:03:40 UTC</createdTime>
+<commentInRDBMS><![CDATA[order date]]></commentInRDBMS>
 <ownerDesignName>cust_orders</ownerDesignName>
 <engineerTo>
 <item key="42C91878-2AD5-AC81-25A8-4B34B8EBB6DC" value="true"/>
@@ -43,6 +45,7 @@
 <Attribute name="cust_no" id="E9C98F95-4F3B-3DBE-C448-187F24BD9867">
 <createdBy>Alvin Aw</createdBy>
 <createdTime>2025-04-08 05:07:39 UTC</createdTime>
+<commentInRDBMS><![CDATA[customer number]]></commentInRDBMS>
 <generatorID>1952CE21-FF19-5208-5597-52D2F0F950D3</generatorID>
 <ownerDesignName>cust_orders</ownerDesignName>
 <engineerTo>

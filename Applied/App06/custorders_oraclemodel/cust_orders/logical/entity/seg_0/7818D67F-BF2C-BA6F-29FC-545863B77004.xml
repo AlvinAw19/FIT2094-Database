@@ -1,0 +1,61 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="7818D67F-BF2C-BA6F-29FC-545863B77004" name="PROD_CATEGORY">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-04-26 21:03:01 UTC</createdTime>
+<ownerDesignName>cust_orders</ownerDesignName>
+<engineerTo>
+<item key="42C91878-2AD5-AC81-25A8-4B34B8EBB6DC" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="pcat_id" id="49015B19-2C6F-DBF7-6D5B-7723AF173F25">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-04-26 21:03:19 UTC</createdTime>
+<commentInRDBMS><![CDATA[product category id]]></commentInRDBMS>
+<ownerDesignName>cust_orders</ownerDesignName>
+<engineerTo>
+<item key="42C91878-2AD5-AC81-25A8-4B34B8EBB6DC" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>3</dataTypePrecision>
+<ownDataTypeParameters>,3,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="pcat_name" id="EFA0D007-9AF8-A23A-388B-9C227F4ACBF6">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-04-26 21:03:19 UTC</createdTime>
+<commentInRDBMS><![CDATA[product category name]]></commentInRDBMS>
+<ownerDesignName>cust_orders</ownerDesignName>
+<engineerTo>
+<item key="42C91878-2AD5-AC81-25A8-4B34B8EBB6DC" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="BD67B6FD-E447-7383-4E94-D07F3B9C1DF9" name="PROD_CATEGORY PK">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-04-26 21:03:32 UTC</createdTime>
+<ownerDesignName>cust_orders</ownerDesignName>
+<engineerTo>
+<item key="42C91878-2AD5-AC81-25A8-4B34B8EBB6DC" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>49015B19-2C6F-DBF7-6D5B-7723AF173F25</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

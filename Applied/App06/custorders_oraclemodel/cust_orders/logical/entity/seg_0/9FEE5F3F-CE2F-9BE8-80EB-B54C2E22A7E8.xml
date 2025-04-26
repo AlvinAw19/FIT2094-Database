@@ -18,6 +18,7 @@
 <Attribute name="cust_no" id="C1553202-C7FD-E85D-A03F-58F4F0BA77CF">
 <createdBy>Alvin Aw</createdBy>
 <createdTime>2025-04-08 05:00:45 UTC</createdTime>
+<commentInRDBMS><![CDATA[customer number]]></commentInRDBMS>
 <ownerDesignName>cust_orders</ownerDesignName>
 <engineerTo>
 <item key="42C91878-2AD5-AC81-25A8-4B34B8EBB6DC" value="true"/>
@@ -27,6 +28,49 @@
 <logicalDatatype>LOGDT019</logicalDatatype>
 <dataTypePrecision>7</dataTypePrecision>
 <ownDataTypeParameters>,7,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="cust_name" id="8EF9A93F-DC22-A152-56F7-1748CE0B5010">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-04-26 20:18:31 UTC</createdTime>
+<commentInRDBMS><![CDATA[customer name]]></commentInRDBMS>
+<ownerDesignName>cust_orders</ownerDesignName>
+<engineerTo>
+<item key="42C91878-2AD5-AC81-25A8-4B34B8EBB6DC" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="cust_address" id="9EFB0AE2-87AB-B8C9-7CAF-968E43E1CE35">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-04-26 20:19:38 UTC</createdTime>
+<commentInRDBMS><![CDATA[customer address]]></commentInRDBMS>
+<ownerDesignName>cust_orders</ownerDesignName>
+<engineerTo>
+<item key="42C91878-2AD5-AC81-25A8-4B34B8EBB6DC" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="cust_phone" id="E59DF05F-FD50-5B9B-CBFE-8069B8509565">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-04-26 20:19:38 UTC</createdTime>
+<commentInRDBMS><![CDATA[customer phone]]></commentInRDBMS>
+<ownerDesignName>cust_orders</ownerDesignName>
+<engineerTo>
+<item key="42C91878-2AD5-AC81-25A8-4B34B8EBB6DC" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>10,,</ownDataTypeParameters>
 </Attribute>
 <Attribute name="class_level" id="9341288F-4D0C-3660-67A4-E7FD5027BA44">
 <createdBy>Alvin Aw</createdBy>
