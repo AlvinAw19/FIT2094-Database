@@ -1,0 +1,8 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<OSDM_Design class="oracle.dbtools.crest.model.design.Design" name="property_rental" id="7EAB6466-0239-C194-7CFB-536C6EA9CE14" version="3.5">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-04-26 21:52:12 UTC</createdTime>
+<ownerDesignName>property_rental</ownerDesignName>
+<capitalNames>false</capitalNames>
+<designId>7EAB6466-0239-C194-7CFB-536C6EA9CE14</designId>
+</OSDM_Design>
