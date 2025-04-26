@@ -1,0 +1,95 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="F90C3039-4660-B1C5-3E2C-5AB74645319B" name="PRODUCT">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-04-26 21:12:57 UTC</createdTime>
+<generatorID>214ECE32-1FBF-CE70-118B-8B67638F58F8</generatorID>
+<ownerDesignName>cust_orders</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="prod_no" id="C89CF6D3-EF43-6224-6AF7-1D18FC6CF40C">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-04-26 21:12:57 UTC</createdTime>
+<commentInRDBMS><![CDATA[product number
+]]></commentInRDBMS>
+<generatorID>46E04221-D513-ECF9-9301-C8319B707BBD</generatorID>
+<ownerDesignName>cust_orders</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,7,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="prod_desc" id="938FC6D2-D5BD-FAEE-EA64-23572F9DCE0E">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-04-26 21:12:57 UTC</createdTime>
+<commentInRDBMS><![CDATA[product description]]></commentInRDBMS>
+<generatorID>296C2ADE-5CF5-5B4B-0A70-9465B24E7D22</generatorID>
+<ownerDesignName>cust_orders</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="prod_unitprice" id="372CA726-2BD1-E0C1-F107-3A6F4B729CD9">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-04-26 21:12:57 UTC</createdTime>
+<commentInRDBMS><![CDATA[product unit price]]></commentInRDBMS>
+<generatorID>BF77C776-D8A3-C191-3D21-00DD5C04720B</generatorID>
+<ownerDesignName>cust_orders</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>3</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,3,2</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="pcat_id" id="8E5F8173-571B-EDCA-7F8A-F05CB641D631">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-04-26 21:12:57 UTC</createdTime>
+<commentInRDBMS><![CDATA[product category id]]></commentInRDBMS>
+<generatorID>9E30CB80-CE84-0CDB-9353-BFEEF99FCA28</generatorID>
+<ownerDesignName>cust_orders</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>3</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="D687FE0A-1E51-D5B2-318F-FFC2CE04522B" referredColumn="9856352A-1EDD-0329-4F30-D6D591ABE14E"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="035385E8-CFB3-CFD9-A78C-6B1CA61803B3" name="PRODUCT_PK">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-04-26 21:12:57 UTC</createdTime>
+<generatorID>28EE5CFA-C2D6-9A31-FBA4-2CFD7DFFB37B</generatorID>
+<ownerDesignName>cust_orders</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="C89CF6D3-EF43-6224-6AF7-1D18FC6CF40C"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="01E983F9-6F22-3E6B-753F-CCC704C082B5" name="prodcategory_product_fk">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-04-26 21:12:57 UTC</createdTime>
+<generatorID>82092291-50FF-4D49-2E5C-7C8FD0D0557E</generatorID>
+<ownerDesignName>cust_orders</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="8E5F8173-571B-EDCA-7F8A-F05CB641D631"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

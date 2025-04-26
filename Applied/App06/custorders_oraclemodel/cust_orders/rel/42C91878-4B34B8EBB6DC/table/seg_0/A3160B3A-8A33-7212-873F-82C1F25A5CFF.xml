@@ -1,0 +1,52 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="A3160B3A-8A33-7212-873F-82C1F25A5CFF" name="PROD_CATEGORY">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-04-26 21:12:57 UTC</createdTime>
+<generatorID>7818D67F-BF2C-BA6F-29FC-545863B77004</generatorID>
+<ownerDesignName>cust_orders</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="pcat_id" id="9856352A-1EDD-0329-4F30-D6D591ABE14E">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-04-26 21:12:57 UTC</createdTime>
+<commentInRDBMS><![CDATA[product category id]]></commentInRDBMS>
+<generatorID>49015B19-2C6F-DBF7-6D5B-7723AF173F25</generatorID>
+<ownerDesignName>cust_orders</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>3</dataTypePrecision>
+<ownDataTypeParameters>,3,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="pcat_name" id="04154FD5-C838-BC58-511E-7BD559B8177D">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-04-26 21:12:57 UTC</createdTime>
+<commentInRDBMS><![CDATA[product category name]]></commentInRDBMS>
+<generatorID>EFA0D007-9AF8-A23A-388B-9C227F4ACBF6</generatorID>
+<ownerDesignName>cust_orders</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="824E45F6-712C-23B8-F2CF-804A648AEB52" name="PROD_CATEGORY_PK">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-04-26 21:12:57 UTC</createdTime>
+<generatorID>BD67B6FD-E447-7383-4E94-D07F3B9C1DF9</generatorID>
+<ownerDesignName>cust_orders</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="9856352A-1EDD-0329-4F30-D6D591ABE14E"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

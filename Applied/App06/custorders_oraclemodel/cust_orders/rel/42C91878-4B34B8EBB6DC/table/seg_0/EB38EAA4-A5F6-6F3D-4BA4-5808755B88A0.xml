@@ -11,6 +11,7 @@
 <Column name="cust_no" id="38978DBF-C17F-8D99-F61E-E974C25CFCA0">
 <createdBy>Alvin Aw</createdBy>
 <createdTime>2025-04-08 05:21:42 UTC</createdTime>
+<commentInRDBMS><![CDATA[customer number]]></commentInRDBMS>
 <generatorID>C1553202-C7FD-E85D-A03F-58F4F0BA77CF</generatorID>
 <ownerDesignName>cust_orders</ownerDesignName>
 <useDomainConstraints>false</useDomainConstraints>
@@ -37,6 +38,46 @@
 <valueDef value="S" description="Silver"/>
 </listOfValues>
 <ownDataTypeParameters>1,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="cust_name" id="0648083E-628D-3ABD-F0E6-B019C041D8C7">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-04-26 21:12:57 UTC</createdTime>
+<commentInRDBMS><![CDATA[customer name]]></commentInRDBMS>
+<generatorID>8EF9A93F-DC22-A152-56F7-1748CE0B5010</generatorID>
+<ownerDesignName>cust_orders</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="cust_address" id="152D4468-2488-E742-BBD7-148410203FEA">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-04-26 21:12:57 UTC</createdTime>
+<commentInRDBMS><![CDATA[customer address]]></commentInRDBMS>
+<generatorID>9EFB0AE2-87AB-B8C9-7CAF-968E43E1CE35</generatorID>
+<ownerDesignName>cust_orders</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="cust_phone" id="9A3F0852-8E62-29D2-4849-09B538622386">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-04-26 21:12:57 UTC</createdTime>
+<commentInRDBMS><![CDATA[customer phone]]></commentInRDBMS>
+<generatorID>E59DF05F-FD50-5B9B-CBFE-8069B8509565</generatorID>
+<ownerDesignName>cust_orders</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>10,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
 </columns>

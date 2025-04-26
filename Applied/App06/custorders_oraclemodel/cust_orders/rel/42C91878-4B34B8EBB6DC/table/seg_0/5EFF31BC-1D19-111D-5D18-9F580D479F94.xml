@@ -11,6 +11,7 @@
 <Column name="order_no" id="D561E902-E212-8C72-96C2-F5ABE88DF9AF">
 <createdBy>Alvin Aw</createdBy>
 <createdTime>2025-04-08 05:21:42 UTC</createdTime>
+<commentInRDBMS><![CDATA[order number]]></commentInRDBMS>
 <generatorID>25BEE034-C4E6-A013-B067-BB60356112C7</generatorID>
 <ownerDesignName>cust_orders</ownerDesignName>
 <useDomainConstraints>false</useDomainConstraints>
@@ -23,6 +24,7 @@
 <Column name="order_date" id="D6B93708-A6DD-26BA-7D81-445451752299">
 <createdBy>Alvin Aw</createdBy>
 <createdTime>2025-04-08 05:21:42 UTC</createdTime>
+<commentInRDBMS><![CDATA[order date]]></commentInRDBMS>
 <generatorID>6BEBEF2E-DE05-7268-2993-67607DC74F25</generatorID>
 <ownerDesignName>cust_orders</ownerDesignName>
 <useDomainConstraints>false</useDomainConstraints>
@@ -34,13 +36,14 @@
 <Column name="cust_no" id="9A580ED9-3CB5-5FB0-1B1F-6EE43A8072A7">
 <createdBy>Alvin Aw</createdBy>
 <createdTime>2025-04-08 05:21:42 UTC</createdTime>
+<commentInRDBMS><![CDATA[customer number]]></commentInRDBMS>
 <generatorID>E9C98F95-4F3B-3DBE-C448-187F24BD9867</generatorID>
 <ownerDesignName>cust_orders</ownerDesignName>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
 <logicalDatatype>LOGDT019</logicalDatatype>
 <dataTypePrecision>7</dataTypePrecision>
-<ownDataTypeParameters>,,</ownDataTypeParameters>
+<ownDataTypeParameters>,7,</ownDataTypeParameters>
 <previousColumn>false</previousColumn>
 <autoIncrementCycle>false</autoIncrementCycle>
 <associations>
@@ -61,7 +64,7 @@
 <colUsage columnID="D561E902-E212-8C72-96C2-F5ABE88DF9AF"/>
 </indexColumnUsage>
 </ind_PK_UK>
-<ind_PK_UK id="418ABE18-1622-C7DA-C57D-15A64E5BD9AC" name="cust_forders_fk">
+<ind_PK_UK id="418ABE18-1622-C7DA-C57D-15A64E5BD9AC" name="cust_orders_fk">
 <createdBy>Alvin Aw</createdBy>
 <createdTime>2025-04-08 05:21:42 UTC</createdTime>
 <generatorID>1952CE21-FF19-5208-5597-52D2F0F950D3</generatorID>
