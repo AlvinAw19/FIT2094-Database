@@ -1,0 +1,91 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="4057DC50-EF46-08F4-7E29-AA905B1F0693" name="PROPERTY">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-04-27 02:06:33 UTC</createdTime>
+<ownerDesignName>property_rental</ownerDesignName>
+<engineerTo>
+<item key="8832D42D-CC6F-9BD4-3188-E39A90D421E6" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="prop_no" id="C0D39659-36B2-AEB5-4C40-F6ECAD3632FD">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-04-27 02:06:43 UTC</createdTime>
+<commentInRDBMS><![CDATA[property number]]></commentInRDBMS>
+<ownerDesignName>property_rental</ownerDesignName>
+<engineerTo>
+<item key="8832D42D-CC6F-9BD4-3188-E39A90D421E6" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,7,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="prop_address" id="0E90C910-803F-AA9C-3ABA-F423B9452F75">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-04-27 02:07:05 UTC</createdTime>
+<commentInRDBMS><![CDATA[property address]]></commentInRDBMS>
+<ownerDesignName>property_rental</ownerDesignName>
+<engineerTo>
+<item key="8832D42D-CC6F-9BD4-3188-E39A90D421E6" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="prop_value" id="2E9A6454-36F3-D60D-92A2-50B1D226A4D0">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-04-27 02:07:30 UTC</createdTime>
+<commentInRDBMS><![CDATA[property value]]></commentInRDBMS>
+<ownerDesignName>property_rental</ownerDesignName>
+<engineerTo>
+<item key="8832D42D-CC6F-9BD4-3188-E39A90D421E6" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,7,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="owner_no" id="5E8204C8-0915-58BD-6F4A-C3B15D28CFB7">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-04-27 23:14:11 UTC</createdTime>
+<commentInRDBMS><![CDATA[owner number]]></commentInRDBMS>
+<generatorID>1735AB9B-B865-987B-3E26-F84E70B65EB8</generatorID>
+<ownerDesignName>property_rental</ownerDesignName>
+<engineerTo>
+<item key="8832D42D-CC6F-9BD4-3188-E39A90D421E6" value="true"/>
+</engineerTo>
+<referedAttribute>8A4B9C1B-EB22-E8F3-15F6-EA962C3BAF60</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,7,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="52683E77-FD6E-0723-7559-7A99E8182BB2" name="PROPERTY PK">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-04-27 02:06:57 UTC</createdTime>
+<ownerDesignName>property_rental</ownerDesignName>
+<engineerTo>
+<item key="8832D42D-CC6F-9BD4-3188-E39A90D421E6" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>C0D39659-36B2-AEB5-4C40-F6ECAD3632FD</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>
