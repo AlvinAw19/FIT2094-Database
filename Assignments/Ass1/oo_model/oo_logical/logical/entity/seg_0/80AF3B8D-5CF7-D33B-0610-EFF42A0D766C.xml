@@ -15,26 +15,32 @@
 <minVolumes>0</minVolumes>
 <normalForm>Third</normalForm>
 <attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
-<Attribute name="passenger_id" id="E9028A74-40FD-6F89-9292-E8B33109A395">
+<Attribute name="passenger_id" id="2286D854-7CCD-D274-CD97-CE88BA5F66E6">
 <createdBy>Alvin Aw</createdBy>
-<createdTime>2025-04-29 16:41:45 UTC</createdTime>
+<createdTime>2025-04-29 17:08:24 UTC</createdTime>
+<commentInRDBMS><![CDATA[passenger id]]></commentInRDBMS>
+<generatorID>575B77BB-33F6-B66D-4CE2-81CD70752017</generatorID>
 <ownerDesignName>oo_logical</ownerDesignName>
 <engineerTo>
 <item key="E8E0ACFB-6C64-43E6-B673-B62A27389BDD" value="true"/>
 </engineerTo>
+<referedAttribute>C369A442-0038-EB77-4340-DC1223606323</referedAttribute>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
 <logicalDatatype>LOGDT019</logicalDatatype>
 <dataTypePrecision>5</dataTypePrecision>
 <ownDataTypeParameters>,5,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="cruise_id" id="B88AA130-761A-FAD2-C4BB-943EFF213450">
+<Attribute name="cruise_id" id="F009AA73-2500-6AA4-4F86-C44BA3A00C4B">
 <createdBy>Alvin Aw</createdBy>
-<createdTime>2025-04-29 16:43:07 UTC</createdTime>
+<createdTime>2025-04-29 17:23:26 UTC</createdTime>
+<commentInRDBMS><![CDATA[cruise id]]></commentInRDBMS>
+<generatorID>75E3AB88-70F3-ABE7-23E3-659F858B4123</generatorID>
 <ownerDesignName>oo_logical</ownerDesignName>
 <engineerTo>
 <item key="E8E0ACFB-6C64-43E6-B673-B62A27389BDD" value="true"/>
 </engineerTo>
+<referedAttribute>D37C61CE-0322-923A-D9DC-F982F7BA1316</referedAttribute>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
 <logicalDatatype>LOGDT019</logicalDatatype>
@@ -54,6 +60,38 @@
 <logicalDatatype>LOGDT008</logicalDatatype>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
+<Attribute name="cabin_no" id="828ECE61-7969-A2B0-25F9-AC00517CCA78">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-04-29 17:25:26 UTC</createdTime>
+<commentInRDBMS><![CDATA[cabin number]]></commentInRDBMS>
+<generatorID>5C06F763-4069-60F8-96BA-767F16782FB2</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="E8E0ACFB-6C64-43E6-B673-B62A27389BDD" value="true"/>
+</engineerTo>
+<referedAttribute>7D4EC8C3-2239-4F70-17CB-4A9313A5BF8F</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>5</dataTypeSize>
+<ownDataTypeParameters>5,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="ship_code" id="A7AC260F-687B-DF0C-4BAD-F3EABB6A5F43">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-04-29 17:25:26 UTC</createdTime>
+<commentInRDBMS><![CDATA[ship code]]></commentInRDBMS>
+<generatorID>5C06F763-4069-60F8-96BA-767F16782FB2</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="E8E0ACFB-6C64-43E6-B673-B62A27389BDD" value="true"/>
+</engineerTo>
+<referedAttribute>94D97569-2103-04C8-3E40-B5F9E7DD60E0</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>5</dataTypePrecision>
+<ownDataTypeParameters>,5,</ownDataTypeParameters>
+</Attribute>
 </attributes>
 <identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
 <identifier id="EE7BF477-ABD0-EC0F-750E-D65AE72DD016" name="MANIFEST PK">
@@ -65,8 +103,8 @@
 </engineerTo>
 <pk>true</pk>
 <usedAttributes>
-<attributeRef>B88AA130-761A-FAD2-C4BB-943EFF213450</attributeRef>
-<attributeRef>E9028A74-40FD-6F89-9292-E8B33109A395</attributeRef>
+<attributeRef>2286D854-7CCD-D274-CD97-CE88BA5F66E6</attributeRef>
+<attributeRef>F009AA73-2500-6AA4-4F86-C44BA3A00C4B</attributeRef>
 </usedAttributes>
 </identifier>
 </identifiers>

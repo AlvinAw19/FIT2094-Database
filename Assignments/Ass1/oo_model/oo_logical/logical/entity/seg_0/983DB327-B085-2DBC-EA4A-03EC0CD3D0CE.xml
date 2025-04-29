@@ -29,14 +29,16 @@
 <dataTypeSize>5</dataTypeSize>
 <ownDataTypeParameters>5,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="ship_code" id="548D6F5D-16B6-6223-D1A4-4A513DC381ED">
+<Attribute name="ship_code" id="94D97569-2103-04C8-3E40-B5F9E7DD60E0">
 <createdBy>Alvin Aw</createdBy>
-<createdTime>2025-04-29 16:25:45 UTC</createdTime>
+<createdTime>2025-04-29 17:01:03 UTC</createdTime>
 <commentInRDBMS><![CDATA[ship code]]></commentInRDBMS>
+<generatorID>09C89D19-CE75-9B01-E9EA-C021A6C258C9</generatorID>
 <ownerDesignName>oo_logical</ownerDesignName>
 <engineerTo>
 <item key="E8E0ACFB-6C64-43E6-B673-B62A27389BDD" value="true"/>
 </engineerTo>
+<referedAttribute>7987DC8C-40F2-0B4E-DF90-999B0B7BF845</referedAttribute>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
 <logicalDatatype>LOGDT019</logicalDatatype>
@@ -82,8 +84,8 @@
 </engineerTo>
 <pk>true</pk>
 <usedAttributes>
-<attributeRef>548D6F5D-16B6-6223-D1A4-4A513DC381ED</attributeRef>
 <attributeRef>7D4EC8C3-2239-4F70-17CB-4A9313A5BF8F</attributeRef>
+<attributeRef>94D97569-2103-04C8-3E40-B5F9E7DD60E0</attributeRef>
 </usedAttributes>
 </identifier>
 </identifiers>
