@@ -1,0 +1,52 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="D413EF65-3623-89F3-2258-F145668618B8" name="PAYMETHOD">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-04-28 01:06:55 UTC</createdTime>
+<generatorID>B6BBD591-C6DD-4ECF-E217-44D39B4E853E</generatorID>
+<ownerDesignName>property_rental</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="paymethod_id" id="95A403B9-4377-3519-B8F5-B9D611057F61">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-04-28 01:06:55 UTC</createdTime>
+<commentInRDBMS><![CDATA[payment method id]]></commentInRDBMS>
+<generatorID>33EE17B2-A053-EF6A-AEB1-167998DD52D7</generatorID>
+<ownerDesignName>property_rental</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,7,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="paymethod_name" id="86403048-0F90-8FD4-26B9-7ED87A0C82B6">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-04-28 01:06:55 UTC</createdTime>
+<commentInRDBMS><![CDATA[payment method name]]></commentInRDBMS>
+<generatorID>B34892E5-E502-1827-DEE4-426EC300023A</generatorID>
+<ownerDesignName>property_rental</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="C36E7B2F-7F7D-6C90-A0AE-F13232D452F9" name="PAYMETHOD_PK">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-04-28 01:06:55 UTC</createdTime>
+<generatorID>7CF9736D-BC4E-FA2C-92C1-32EA3F12A6B4</generatorID>
+<ownerDesignName>property_rental</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="95A403B9-4377-3519-B8F5-B9D611057F61"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

@@ -1,0 +1,93 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="15EB1693-65AD-0D4D-E71B-2D78E5867360" name="PROPERTY">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-04-28 01:06:55 UTC</createdTime>
+<generatorID>4057DC50-EF46-08F4-7E29-AA905B1F0693</generatorID>
+<ownerDesignName>property_rental</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="prop_no" id="38C7F46D-3AD5-18E1-EEC3-85111E97E239">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-04-28 01:06:55 UTC</createdTime>
+<commentInRDBMS><![CDATA[property number]]></commentInRDBMS>
+<generatorID>C0D39659-36B2-AEB5-4C40-F6ECAD3632FD</generatorID>
+<ownerDesignName>property_rental</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,7,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="prop_address" id="6A1183F5-62E2-E4A9-331B-614DC59D97CE">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-04-28 01:06:55 UTC</createdTime>
+<commentInRDBMS><![CDATA[property address]]></commentInRDBMS>
+<generatorID>0E90C910-803F-AA9C-3ABA-F423B9452F75</generatorID>
+<ownerDesignName>property_rental</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="prop_value" id="5E7BEA1B-3636-073A-4EB2-103CF7610B07">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-04-28 01:06:55 UTC</createdTime>
+<commentInRDBMS><![CDATA[property value]]></commentInRDBMS>
+<generatorID>2E9A6454-36F3-D60D-92A2-50B1D226A4D0</generatorID>
+<ownerDesignName>property_rental</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,7,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="owner_no" id="A9F8DEA8-DCA4-7576-31A7-CB6126D91D39">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-04-28 01:06:55 UTC</createdTime>
+<commentInRDBMS><![CDATA[owner number]]></commentInRDBMS>
+<generatorID>5E8204C8-0915-58BD-6F4A-C3B15D28CFB7</generatorID>
+<ownerDesignName>property_rental</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="EA038591-0B85-3D59-5A9A-843D8736BCA0" referredColumn="1B72745F-F2E7-C17D-6957-7B90AB6BC5CF"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="78F8BEE2-43A7-AC12-A5AF-3D53744C5A2C" name="PROPERTY_PK">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-04-28 01:06:55 UTC</createdTime>
+<generatorID>52683E77-FD6E-0723-7559-7A99E8182BB2</generatorID>
+<ownerDesignName>property_rental</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="38C7F46D-3AD5-18E1-EEC3-85111E97E239"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="0EE2652D-F1B9-3036-5D5D-B807302D36CB" name="owner_property_fk">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-04-28 01:06:55 UTC</createdTime>
+<generatorID>1735AB9B-B865-987B-3E26-F84E70B65EB8</generatorID>
+<ownerDesignName>property_rental</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="A9F8DEA8-DCA4-7576-31A7-CB6126D91D39"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

@@ -1,0 +1,80 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="C4ECB884-69F5-E574-57F1-91A5250B65BE" name="OWNER">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-04-28 01:06:55 UTC</createdTime>
+<generatorID>E1F497E0-859E-1E0A-74C3-6673B6601E4D</generatorID>
+<ownerDesignName>property_rental</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="owner_no" id="1B72745F-F2E7-C17D-6957-7B90AB6BC5CF">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-04-28 01:06:55 UTC</createdTime>
+<commentInRDBMS><![CDATA[owner number]]></commentInRDBMS>
+<generatorID>8A4B9C1B-EB22-E8F3-15F6-EA962C3BAF60</generatorID>
+<ownerDesignName>property_rental</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,7,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="owner_givname" id="C5DF37A4-C5AC-9DB1-0AB0-7FC24FB12E77">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-04-28 01:06:55 UTC</createdTime>
+<commentInRDBMS><![CDATA[owner given name]]></commentInRDBMS>
+<generatorID>D4B9C118-B475-7FAE-C7D3-2A2B19C0B7A2</generatorID>
+<ownerDesignName>property_rental</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="owner_famname" id="0BA8F93A-1E97-FE96-7AEB-6E0BBA6EC2D6">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-04-28 01:06:55 UTC</createdTime>
+<commentInRDBMS><![CDATA[owner family name]]></commentInRDBMS>
+<generatorID>1F262B3D-5943-182F-0EE6-B37C3A2B5CFC</generatorID>
+<ownerDesignName>property_rental</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="owner_address" id="612310A1-D89D-1FC2-926C-95B02AE38C1C">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-04-28 01:06:55 UTC</createdTime>
+<commentInRDBMS><![CDATA[owner address]]></commentInRDBMS>
+<generatorID>C29AC050-9B18-8F45-5338-1DB2A177C59B</generatorID>
+<ownerDesignName>property_rental</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="AB3A0E75-A30E-6422-A0DF-3A00B3F9219F" name="DAMAGE_PKv1">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-04-28 01:06:55 UTC</createdTime>
+<generatorID>576FEA91-B640-3E78-CB60-21642F35460F</generatorID>
+<ownerDesignName>property_rental</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="1B72745F-F2E7-C17D-6957-7B90AB6BC5CF"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

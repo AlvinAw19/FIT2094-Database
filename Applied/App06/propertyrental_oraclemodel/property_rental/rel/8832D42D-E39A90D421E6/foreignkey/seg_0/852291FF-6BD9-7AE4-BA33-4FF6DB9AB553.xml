@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="852291FF-6BD9-7AE4-BA33-4FF6DB9AB553" containerWithKeyObject="C7987FFC-C166-849F-F9A7-067DB052A93F" localFKIndex="E95446DF-20DC-B841-F5CC-0269FC067616" name="damage_payment_fkv2">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-04-28 01:06:55 UTC</createdTime>
+<generatorID>455DC46C-0AEA-AC8C-A921-3A4D26C5E104</generatorID>
+<ownerDesignName>property_rental</ownerDesignName>
+<referredTableLongName>PAYMENT</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>C805FA68-3211-F030-AF24-4F89BCB648CB</referredTableID>
+<keyObject>2E58D884-95FC-C66E-DFD6-3FBAE89C5F6A</keyObject>
+<referredKeyID>2E58D884-95FC-C66E-DFD6-3FBAE89C5F6A</referredKeyID>
+<mandatory>false</mandatory>
+<refColNames>pay_no</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

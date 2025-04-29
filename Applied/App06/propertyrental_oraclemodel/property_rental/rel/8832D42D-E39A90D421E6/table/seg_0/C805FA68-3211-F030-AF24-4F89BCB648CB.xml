@@ -1,0 +1,173 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="C805FA68-3211-F030-AF24-4F89BCB648CB" name="PAYMENT">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-04-28 01:06:55 UTC</createdTime>
+<generatorID>A924DF8F-6260-2350-5E00-6D4785CF7E9C</generatorID>
+<ownerDesignName>property_rental</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="pay_no" id="571B4556-66F5-90C9-FFA0-A16EA27CD7D9">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-04-28 01:06:55 UTC</createdTime>
+<commentInRDBMS><![CDATA[payment number]]></commentInRDBMS>
+<generatorID>A1E7302D-6A52-6895-003D-783C5004788E</generatorID>
+<ownerDesignName>property_rental</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,7,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="pay_date" id="1C925216-A1D8-1C26-0F8F-F483F57E62B6">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-04-28 01:06:55 UTC</createdTime>
+<commentInRDBMS><![CDATA[payment date]]></commentInRDBMS>
+<generatorID>8126D8ED-2E6E-8946-06EC-B0031859E589</generatorID>
+<ownerDesignName>property_rental</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="pay_type" id="21C39827-4807-D17A-3301-D4A76FB70549">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-04-28 01:06:55 UTC</createdTime>
+<commentInRDBMS><![CDATA[payment type]]></commentInRDBMS>
+<generatorID>1F99D8D9-0CD6-8E69-494B-43AEF2206A7E</generatorID>
+<ownerDesignName>property_rental</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="pay_amount" id="09C09D3D-234A-4FFE-7AD5-3C1A2F66A2D0">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-04-28 01:06:55 UTC</createdTime>
+<commentInRDBMS><![CDATA[payment amount]]></commentInRDBMS>
+<generatorID>A148004A-EFB1-DFC6-1ED4-E590E6FE2E41</generatorID>
+<ownerDesignName>property_rental</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,7,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="dam_no" id="9F8D2072-91C7-3990-A1D7-802F488AFBC2">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-04-28 01:06:55 UTC</createdTime>
+<commentInRDBMS><![CDATA[damage number]]></commentInRDBMS>
+<generatorID>9854EB05-6B8B-C91A-94C9-1BD3C7389F43</generatorID>
+<ownerDesignName>property_rental</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="464EDAD7-250D-F3F4-9A03-AA08AE1E8558" referredColumn="706A28B0-BDBF-A305-CE6B-D5067CE5828B"/>
+</associations>
+</Column>
+<Column name="paymethod_id" id="1BFBD2CD-82B1-A9CB-283B-B5435DCB33FC">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-04-28 01:06:55 UTC</createdTime>
+<commentInRDBMS><![CDATA[payment method id]]></commentInRDBMS>
+<generatorID>ACA8BE23-2FFE-253C-78E4-A4857ACC51B0</generatorID>
+<ownerDesignName>property_rental</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="B91AA533-65A9-A1F1-9C02-4089797CAC04" referredColumn="95A403B9-4377-3519-B8F5-B9D611057F61"/>
+</associations>
+</Column>
+<Column name="rent_agreement_no" id="8227242E-1E7C-2F77-6FA4-A9DF1581AEC0">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-04-28 01:06:55 UTC</createdTime>
+<commentInRDBMS><![CDATA[rent agreement number]]></commentInRDBMS>
+<generatorID>5696AEB6-FBAF-7559-945A-530DCDA4345E</generatorID>
+<ownerDesignName>property_rental</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="22116AA1-3A78-ACE9-0DE8-45F378FD3590" referredColumn="C978C836-551F-EC85-9C96-367BDDEB3C7F"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="2E58D884-95FC-C66E-DFD6-3FBAE89C5F6A" name="PAYMENT_PK">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-04-28 01:06:55 UTC</createdTime>
+<generatorID>D9CB0ACD-00F0-0E47-1D72-F09DF6B524D5</generatorID>
+<ownerDesignName>property_rental</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="571B4556-66F5-90C9-FFA0-A16EA27CD7D9"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="4D089368-6BA2-29CD-C2BC-63ADFAA48D8D" name="PAYMENT__IDX">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-04-28 01:06:55 UTC</createdTime>
+<ownerDesignName>property_rental</ownerDesignName>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<relationGeneratorID>455DC46C-0AEA-AC8C-A921-3A4D26C5E104</relationGeneratorID>
+<indexColumnUsage>
+<colUsage columnID="9F8D2072-91C7-3990-A1D7-802F488AFBC2"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="130E325F-9475-7490-951E-8E6868EC4730" name="damage_payment_fk">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-04-28 01:06:55 UTC</createdTime>
+<generatorID>455DC46C-0AEA-AC8C-A921-3A4D26C5E104</generatorID>
+<ownerDesignName>property_rental</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="9F8D2072-91C7-3990-A1D7-802F488AFBC2"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="DC60D24B-62BA-5112-EE7F-7A60C9D852C8" name="paymethod_payment_fk">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-04-28 01:06:55 UTC</createdTime>
+<generatorID>60CE7C37-7D35-74F8-0D55-26BFFA8E6A40</generatorID>
+<ownerDesignName>property_rental</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="1BFBD2CD-82B1-A9CB-283B-B5435DCB33FC"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="C8FFAC36-8A7A-32A7-59E5-2781E7346E6A" name="property_payment_fk">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-04-28 01:06:55 UTC</createdTime>
+<generatorID>64CBE410-2B99-4AA5-4FD2-B65DD41F91F6</generatorID>
+<ownerDesignName>property_rental</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="8227242E-1E7C-2F77-6FA4-A9DF1581AEC0"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>
