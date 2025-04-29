@@ -1,0 +1,92 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="D5E7EF30-5F42-97E6-FB1B-E3619EF4D9F0" name="ADDRESS">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-04-29 16:50:22 UTC</createdTime>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="E8E0ACFB-6C64-43E6-B673-B62A27389BDD" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="street" id="543FDB05-CC85-3DEC-DCCF-A94C44A8ED23">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-04-29 16:50:41 UTC</createdTime>
+<commentInRDBMS><![CDATA[street including street number]]></commentInRDBMS>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="E8E0ACFB-6C64-43E6-B673-B62A27389BDD" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="town" id="C8D6CE5E-9DEA-9D09-21D9-13EB9E7B3733">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-04-29 16:50:57 UTC</createdTime>
+<commentInRDBMS><![CDATA[town]]></commentInRDBMS>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="E8E0ACFB-6C64-43E6-B673-B62A27389BDD" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20</dataTypeSize>
+<ownDataTypeParameters>20,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="postcode" id="3DFE563A-AF3A-D7AB-0BE4-ACC6598FA589">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-04-29 16:51:06 UTC</createdTime>
+<commentInRDBMS><![CDATA[postcode]]></commentInRDBMS>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="E8E0ACFB-6C64-43E6-B673-B62A27389BDD" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>4</dataTypePrecision>
+<ownDataTypeParameters>,4,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="country" id="BCCAAA6B-34C5-493F-1F48-B96AB040EE14">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-04-29 16:51:27 UTC</createdTime>
+<commentInRDBMS><![CDATA[country]]></commentInRDBMS>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="E8E0ACFB-6C64-43E6-B673-B62A27389BDD" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20</dataTypeSize>
+<ownDataTypeParameters>20,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="DA5B1A1F-6D12-7C40-E7B9-70DF3BCDDBB4" name="ADDRESS PK">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-04-29 16:50:54 UTC</createdTime>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="E8E0ACFB-6C64-43E6-B673-B62A27389BDD" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>543FDB05-CC85-3DEC-DCCF-A94C44A8ED23</attributeRef>
+<attributeRef>C8D6CE5E-9DEA-9D09-21D9-13EB9E7B3733</attributeRef>
+<attributeRef>3DFE563A-AF3A-D7AB-0BE4-ACC6598FA589</attributeRef>
+<attributeRef>BCCAAA6B-34C5-493F-1F48-B96AB040EE14</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>
