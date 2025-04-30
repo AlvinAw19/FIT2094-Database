@@ -84,6 +84,21 @@
 <logicalDatatype>LOGDT007</logicalDatatype>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
+<Attribute name="passenger_phone_no" id="26E55321-0A8D-FE48-4AC7-2799E8622656">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-04-30 06:30:32 UTC</createdTime>
+<commentInRDBMS><![CDATA[passenger phone number]]></commentInRDBMS>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="E8E0ACFB-6C64-43E6-B673-B62A27389BDD" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+</Attribute>
 <Attribute name="passenger_guardian_id" id="28A8B655-F15C-FBA0-7740-82BF474B793E">
 <createdBy>Alvin Aw</createdBy>
 <createdTime>2025-04-29 17:07:01 UTC</createdTime>

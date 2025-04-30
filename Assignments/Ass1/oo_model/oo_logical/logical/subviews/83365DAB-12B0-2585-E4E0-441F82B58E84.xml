@@ -28,7 +28,7 @@
 </OView>
 <OView class="oracle.dbtools.crest.swingui.logical.TVEntity" oid="4488D2ED-54CC-18FD-5D12-9F1157114D64" otype="Entity" vid="4464211D-0B03-5595-A93C-32E3C3C86F81">
 <hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
-<bounds x="789" y="661" width="167" height="166"/>
+<bounds x="789" y="661" width="167" height="180"/>
 </OView>
 <OView class="oracle.dbtools.crest.swingui.logical.TVEntity" oid="4E42BE37-403D-2314-8269-6615BC2383E7" otype="Entity" vid="3B16E6E9-E186-69D3-1958-38CD06F351A2">
 <hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
