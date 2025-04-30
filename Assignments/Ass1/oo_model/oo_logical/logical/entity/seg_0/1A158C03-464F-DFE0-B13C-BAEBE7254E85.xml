@@ -1,0 +1,77 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="1A158C03-464F-DFE0-B13C-BAEBE7254E85" name="COUNTRY">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-04-30 05:16:52 UTC</createdTime>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="E8E0ACFB-6C64-43E6-B673-B62A27389BDD" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="country_code" id="7764B04A-F02A-1B49-D868-18E456DB96AD">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-04-30 05:17:01 UTC</createdTime>
+<commentInRDBMS><![CDATA[country code]]></commentInRDBMS>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="E8E0ACFB-6C64-43E6-B673-B62A27389BDD" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>3</dataTypePrecision>
+<ownDataTypeParameters>,3,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="country_name" id="E27BBE9F-BF2D-7944-0C4B-E5CBDDB732B2">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-04-30 05:18:24 UTC</createdTime>
+<commentInRDBMS><![CDATA[country name]]></commentInRDBMS>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="E8E0ACFB-6C64-43E6-B673-B62A27389BDD" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30</dataTypeSize>
+<ownDataTypeParameters>30,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="port_code" id="227BEB9C-E88B-8689-CD77-24F1D20FCD21">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-04-30 05:40:57 UTC</createdTime>
+<commentInRDBMS><![CDATA[port code]]></commentInRDBMS>
+<generatorID>65BD9B54-BBAD-B627-B2B4-3EE40436DF46</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="E8E0ACFB-6C64-43E6-B673-B62A27389BDD" value="true"/>
+</engineerTo>
+<referedAttribute>AF1A0369-6E42-429B-54AC-A6A26EA7DFB6</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>5</dataTypePrecision>
+<ownDataTypeParameters>,5,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="67573D8B-14C1-B420-E435-9C74AC948060" name="COUNTRY PK">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-04-30 05:18:13 UTC</createdTime>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="E8E0ACFB-6C64-43E6-B673-B62A27389BDD" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>7764B04A-F02A-1B49-D868-18E456DB96AD</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

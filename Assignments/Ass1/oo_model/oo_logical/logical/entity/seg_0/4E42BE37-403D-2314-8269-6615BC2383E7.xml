@@ -84,20 +84,6 @@
 <dataTypePrecision>5</dataTypePrecision>
 <ownDataTypeParameters>,5,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="ship_country" id="DA6AF655-A8E3-70DB-86EB-C0F353486596">
-<createdBy>Alvin Aw</createdBy>
-<createdTime>2025-04-29 16:15:58 UTC</createdTime>
-<commentInRDBMS><![CDATA[the country where the ship is registered]]></commentInRDBMS>
-<ownerDesignName>oo_logical</ownerDesignName>
-<engineerTo>
-<item key="E8E0ACFB-6C64-43E6-B673-B62A27389BDD" value="true"/>
-</engineerTo>
-<useDomainConstraints>false</useDomainConstraints>
-<use>1</use>
-<logicalDatatype>LOGDT024</logicalDatatype>
-<dataTypeSize>20</dataTypeSize>
-<ownDataTypeParameters>20,,</ownDataTypeParameters>
-</Attribute>
 <Attribute name="operator_id" id="F0EE618E-A32A-FFED-1FBE-8D066532E16B">
 <createdBy>Alvin Aw</createdBy>
 <createdTime>2025-04-29 16:57:16 UTC</createdTime>
@@ -113,6 +99,22 @@
 <logicalDatatype>LOGDT019</logicalDatatype>
 <dataTypePrecision>5</dataTypePrecision>
 <ownDataTypeParameters>,5,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="country_code" id="DC41B3E1-F1B2-A22E-AADA-8B32FD4A7E4F">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-04-30 06:06:58 UTC</createdTime>
+<commentInRDBMS><![CDATA[country code]]></commentInRDBMS>
+<generatorID>38CE160C-B562-15D0-9975-0B5648EEAA65</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="E8E0ACFB-6C64-43E6-B673-B62A27389BDD" value="true"/>
+</engineerTo>
+<referedAttribute>7764B04A-F02A-1B49-D868-18E456DB96AD</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>3</dataTypePrecision>
+<ownDataTypeParameters>,3,</ownDataTypeParameters>
 </Attribute>
 </attributes>
 <identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">

@@ -1,0 +1,22 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="ship_country_fk" directorySegmentName="seg_0" id="38CE160C-B562-15D0-9975-0B5648EEAA65">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-04-30 06:06:10 UTC</createdTime>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="E8E0ACFB-6C64-43E6-B673-B62A27389BDD" value="true"/>
+</engineerTo>
+<sourcePk>3F281083-7B70-1277-E63D-7A214357FBE4</sourcePk>
+<targetPk>67573D8B-14C1-B420-E435-9C74AC948060</targetPk>
+<identifying>false</identifying>
+<nameOnSource>registered in</nameOnSource>
+<nameOnTarget> </nameOnTarget>
+<optionalSource>false</optionalSource>
+<optionalTarget>true</optionalTarget>
+<sourceCardinality>*</sourceCardinality>
+<sourceEntity>4E42BE37-403D-2314-8269-6615BC2383E7</sourceEntity>
+<targetCardinalityString>1</targetCardinalityString>
+<targetEntity>1A158C03-464F-DFE0-B13C-BAEBE7254E85</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

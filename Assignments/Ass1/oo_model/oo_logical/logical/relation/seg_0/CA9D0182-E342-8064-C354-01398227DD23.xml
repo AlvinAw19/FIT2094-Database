@@ -1,0 +1,21 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="port_cruiseport_fk" directorySegmentName="seg_0" id="CA9D0182-E342-8064-C354-01398227DD23">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-04-30 05:53:04 UTC</createdTime>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="E8E0ACFB-6C64-43E6-B673-B62A27389BDD" value="true"/>
+</engineerTo>
+<sourcePk>DC34B370-0BD8-F0B2-931A-40FE67D7D2B6</sourcePk>
+<identifying>false</identifying>
+<nameOnSource>visited by</nameOnSource>
+<nameOnTarget> </nameOnTarget>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>CD22F902-2DF5-AB91-092C-E4627D1CB4A4</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>E3EDEF5E-1042-2EA9-0E89-A4C78B0C582D</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>
