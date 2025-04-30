@@ -62,15 +62,22 @@
 <Attribute name="cabin_class" id="8D48A8E2-3E30-E662-1371-5A3225917EC4">
 <createdBy>Alvin Aw</createdBy>
 <createdTime>2025-04-29 16:25:46 UTC</createdTime>
-<commentInRDBMS><![CDATA[cabin's class]]></commentInRDBMS>
+<commentInRDBMS><![CDATA[cabin's class, I - Interior, O - Ocean view, B - Balcony, S- Suite ]]></commentInRDBMS>
 <ownerDesignName>oo_logical</ownerDesignName>
 <engineerTo>
 <item key="E8E0ACFB-6C64-43E6-B673-B62A27389BDD" value="true"/>
 </engineerTo>
+<constraintName>chk_cabinclass</constraintName>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
 <logicalDatatype>LOGDT025</logicalDatatype>
 <dataTypeSize>1</dataTypeSize>
+<listOfValues>
+<valueDef value="B" description="Balcony"/>
+<valueDef value="I" description="Interior"/>
+<valueDef value="O" description="Ocean View"/>
+<valueDef value="S" description="Suite"/>
+</listOfValues>
 <ownDataTypeParameters>1,,</ownDataTypeParameters>
 </Attribute>
 </attributes>

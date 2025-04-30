@@ -47,15 +47,20 @@
 <Attribute name="dep_arr" id="04A41162-A8A1-CDCA-2643-D10B94409A59">
 <createdBy>Alvin Aw</createdBy>
 <createdTime>2025-04-30 05:33:04 UTC</createdTime>
-<commentInRDBMS><![CDATA[departure or arrival time at the port]]></commentInRDBMS>
+<commentInRDBMS><![CDATA[departure or arrival time at the port, arrive - time cruise arriving the port, depart - time cruise depart from the port]]></commentInRDBMS>
 <ownerDesignName>oo_logical</ownerDesignName>
 <engineerTo>
 <item key="E8E0ACFB-6C64-43E6-B673-B62A27389BDD" value="true"/>
 </engineerTo>
+<constraintName>chk_deparr</constraintName>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
 <logicalDatatype>LOGDT025</logicalDatatype>
 <dataTypeSize>6</dataTypeSize>
+<listOfValues>
+<valueDef value="Arrive" description="Time of Cruise Arrival"/>
+<valueDef value="Depart" description="Time of Cruise Departure"/>
+</listOfValues>
 <ownDataTypeParameters>6,,</ownDataTypeParameters>
 </Attribute>
 <Attribute name="port_code" id="2353BEAA-BFDD-02D7-FB43-D8688AA230AE">
