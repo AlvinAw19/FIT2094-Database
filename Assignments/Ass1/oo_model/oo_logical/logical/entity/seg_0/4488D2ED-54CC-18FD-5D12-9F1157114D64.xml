@@ -116,69 +116,21 @@
 <dataTypePrecision>5</dataTypePrecision>
 <ownDataTypeParameters>,5,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="street" id="0BC19AE0-124E-57C6-E198-3C7F37437C7E">
+<Attribute name="adr_no" id="2F2A20B8-9752-C2DC-B475-6496BD36D19D">
 <createdBy>Alvin Aw</createdBy>
-<createdTime>2025-04-29 17:45:02 UTC</createdTime>
-<commentInRDBMS><![CDATA[street]]></commentInRDBMS>
+<createdTime>2025-04-30 11:35:57 UTC</createdTime>
+<commentInRDBMS><![CDATA[address number (surrogate PK)]]></commentInRDBMS>
 <generatorID>7ADD6CAE-B8D8-61B3-7BB2-6581778B12A3</generatorID>
 <ownerDesignName>oo_logical</ownerDesignName>
 <engineerTo>
 <item key="E8E0ACFB-6C64-43E6-B673-B62A27389BDD" value="true"/>
 </engineerTo>
-<referedAttribute>33E3349E-92FC-E0AD-4021-2EFF83C005DF</referedAttribute>
-<useDomainConstraints>false</useDomainConstraints>
-<use>1</use>
-<logicalDatatype>LOGDT024</logicalDatatype>
-<dataTypeSize>50</dataTypeSize>
-<ownDataTypeParameters>50,,</ownDataTypeParameters>
-</Attribute>
-<Attribute name="town" id="EA8AEADD-D3FF-E721-FC70-97972428D752">
-<createdBy>Alvin Aw</createdBy>
-<createdTime>2025-04-29 17:45:02 UTC</createdTime>
-<commentInRDBMS><![CDATA[town]]></commentInRDBMS>
-<generatorID>7ADD6CAE-B8D8-61B3-7BB2-6581778B12A3</generatorID>
-<ownerDesignName>oo_logical</ownerDesignName>
-<engineerTo>
-<item key="E8E0ACFB-6C64-43E6-B673-B62A27389BDD" value="true"/>
-</engineerTo>
-<referedAttribute>0759526A-8FA6-1B9B-8DB2-27BFB0FAA61F</referedAttribute>
-<useDomainConstraints>false</useDomainConstraints>
-<use>1</use>
-<logicalDatatype>LOGDT024</logicalDatatype>
-<dataTypeSize>30</dataTypeSize>
-<ownDataTypeParameters>30,,</ownDataTypeParameters>
-</Attribute>
-<Attribute name="postcode" id="F9F68028-6CDE-B388-A5EE-7CCD8E9903B5">
-<createdBy>Alvin Aw</createdBy>
-<createdTime>2025-04-29 17:45:02 UTC</createdTime>
-<commentInRDBMS><![CDATA[postcode]]></commentInRDBMS>
-<generatorID>7ADD6CAE-B8D8-61B3-7BB2-6581778B12A3</generatorID>
-<ownerDesignName>oo_logical</ownerDesignName>
-<engineerTo>
-<item key="E8E0ACFB-6C64-43E6-B673-B62A27389BDD" value="true"/>
-</engineerTo>
-<referedAttribute>153B8EA4-9414-315B-B0B2-37180BE87894</referedAttribute>
+<referedAttribute>4F629B44-EF60-7E58-D263-1215BD5D4D26</referedAttribute>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
 <logicalDatatype>LOGDT019</logicalDatatype>
-<dataTypePrecision>4</dataTypePrecision>
-<ownDataTypeParameters>,4,</ownDataTypeParameters>
-</Attribute>
-<Attribute name="country_code" id="9699E397-AE0C-9288-FFE2-E80DE767B49E">
-<createdBy>Alvin Aw</createdBy>
-<createdTime>2025-04-30 06:24:00 UTC</createdTime>
-<commentInRDBMS><![CDATA[country code]]></commentInRDBMS>
-<generatorID>7ADD6CAE-B8D8-61B3-7BB2-6581778B12A3</generatorID>
-<ownerDesignName>oo_logical</ownerDesignName>
-<engineerTo>
-<item key="E8E0ACFB-6C64-43E6-B673-B62A27389BDD" value="true"/>
-</engineerTo>
-<referedAttribute>CBB8DE1C-BA46-8511-173B-4980933779A4</referedAttribute>
-<useDomainConstraints>false</useDomainConstraints>
-<use>1</use>
-<logicalDatatype>LOGDT019</logicalDatatype>
-<dataTypePrecision>3</dataTypePrecision>
-<ownDataTypeParameters>,3,</ownDataTypeParameters>
+<dataTypePrecision>5</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
 </attributes>
 <identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">

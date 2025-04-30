@@ -15,6 +15,20 @@
 <minVolumes>0</minVolumes>
 <normalForm>Third</normalForm>
 <attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="adr_no" id="4F629B44-EF60-7E58-D263-1215BD5D4D26">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-04-30 11:35:25 UTC</createdTime>
+<commentInRDBMS><![CDATA[address number (surrogate PK)]]></commentInRDBMS>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="E8E0ACFB-6C64-43E6-B673-B62A27389BDD" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>5</dataTypePrecision>
+<ownDataTypeParameters>,5,</ownDataTypeParameters>
+</Attribute>
 <Attribute name="street" id="33E3349E-92FC-E0AD-4021-2EFF83C005DF">
 <createdBy>Alvin Aw</createdBy>
 <createdTime>2025-04-29 17:43:00 UTC</createdTime>
@@ -83,6 +97,18 @@
 <item key="E8E0ACFB-6C64-43E6-B673-B62A27389BDD" value="true"/>
 </engineerTo>
 <pk>true</pk>
+<usedAttributes>
+<attributeRef>4F629B44-EF60-7E58-D263-1215BD5D4D26</attributeRef>
+</usedAttributes>
+</identifier>
+<identifier id="E019D717-5258-85EC-B479-40DB61DC940C" name="ADDRESS NK">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-04-30 11:38:03 UTC</createdTime>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="E8E0ACFB-6C64-43E6-B673-B62A27389BDD" value="true"/>
+</engineerTo>
+<newElementsIDs>33E3349E-92FC-E0AD-4021-2EFF83C005DF,0759526A-8FA6-1B9B-8DB2-27BFB0FAA61F,153B8EA4-9414-315B-B0B2-37180BE87894,CBB8DE1C-BA46-8511-173B-4980933779A4</newElementsIDs>
 <usedAttributes>
 <attributeRef>33E3349E-92FC-E0AD-4021-2EFF83C005DF</attributeRef>
 <attributeRef>0759526A-8FA6-1B9B-8DB2-27BFB0FAA61F</attributeRef>
