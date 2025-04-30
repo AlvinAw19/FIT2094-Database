@@ -57,19 +57,21 @@
 <dataTypePrecision>4</dataTypePrecision>
 <ownDataTypeParameters>,4,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="country" id="424F8861-BB06-EB07-D5C9-147657AF2BDD">
+<Attribute name="country_code" id="CBB8DE1C-BA46-8511-173B-4980933779A4">
 <createdBy>Alvin Aw</createdBy>
-<createdTime>2025-04-29 17:42:59 UTC</createdTime>
-<commentInRDBMS><![CDATA[country]]></commentInRDBMS>
+<createdTime>2025-04-30 06:20:24 UTC</createdTime>
+<commentInRDBMS><![CDATA[country code]]></commentInRDBMS>
+<generatorID>95ACA564-B464-F1C7-4FC6-4D0A92CC5E64</generatorID>
 <ownerDesignName>oo_logical</ownerDesignName>
 <engineerTo>
 <item key="E8E0ACFB-6C64-43E6-B673-B62A27389BDD" value="true"/>
 </engineerTo>
+<referedAttribute>7764B04A-F02A-1B49-D868-18E456DB96AD</referedAttribute>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
-<logicalDatatype>LOGDT024</logicalDatatype>
-<dataTypeSize>20</dataTypeSize>
-<ownDataTypeParameters>20,,</ownDataTypeParameters>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>3</dataTypePrecision>
+<ownDataTypeParameters>,3,</ownDataTypeParameters>
 </Attribute>
 </attributes>
 <identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
@@ -85,7 +87,7 @@
 <attributeRef>33E3349E-92FC-E0AD-4021-2EFF83C005DF</attributeRef>
 <attributeRef>0759526A-8FA6-1B9B-8DB2-27BFB0FAA61F</attributeRef>
 <attributeRef>153B8EA4-9414-315B-B0B2-37180BE87894</attributeRef>
-<attributeRef>424F8861-BB06-EB07-D5C9-147657AF2BDD</attributeRef>
+<attributeRef>CBB8DE1C-BA46-8511-173B-4980933779A4</attributeRef>
 </usedAttributes>
 </identifier>
 </identifiers>

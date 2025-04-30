@@ -73,14 +73,16 @@
 <dataTypeScale>6</dataTypeScale>
 <ownDataTypeParameters>,9,6</ownDataTypeParameters>
 </Attribute>
-<Attribute name="country_code" id="31657516-FFB3-92F8-4C93-3B2538E8BD7A">
+<Attribute name="country_code" id="62A0A587-8F60-DBB1-6368-029A53160DCD">
 <createdBy>Alvin Aw</createdBy>
-<createdTime>2025-04-30 05:07:07 UTC</createdTime>
+<createdTime>2025-04-30 06:16:38 UTC</createdTime>
 <commentInRDBMS><![CDATA[country code]]></commentInRDBMS>
+<generatorID>424E4100-743D-1AB6-10CB-D4C920E870CC</generatorID>
 <ownerDesignName>oo_logical</ownerDesignName>
 <engineerTo>
 <item key="E8E0ACFB-6C64-43E6-B673-B62A27389BDD" value="true"/>
 </engineerTo>
+<referedAttribute>7764B04A-F02A-1B49-D868-18E456DB96AD</referedAttribute>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
 <logicalDatatype>LOGDT019</logicalDatatype>
