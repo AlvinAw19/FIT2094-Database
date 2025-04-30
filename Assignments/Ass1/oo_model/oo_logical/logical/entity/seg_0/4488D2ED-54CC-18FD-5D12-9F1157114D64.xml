@@ -37,6 +37,7 @@
 <engineerTo>
 <item key="E8E0ACFB-6C64-43E6-B673-B62A27389BDD" value="true"/>
 </engineerTo>
+<nullsAllowed>true</nullsAllowed>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
 <logicalDatatype>LOGDT024</logicalDatatype>
@@ -51,6 +52,7 @@
 <engineerTo>
 <item key="E8E0ACFB-6C64-43E6-B673-B62A27389BDD" value="true"/>
 </engineerTo>
+<nullsAllowed>true</nullsAllowed>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
 <logicalDatatype>LOGDT024</logicalDatatype>
@@ -60,15 +62,21 @@
 <Attribute name="passenger_gender" id="CE22AD87-2B94-8116-1E84-ECA6C214CC01">
 <createdBy>Alvin Aw</createdBy>
 <createdTime>2025-04-29 16:48:03 UTC</createdTime>
-<commentInRDBMS><![CDATA[passenger's gender]]></commentInRDBMS>
+<commentInRDBMS><![CDATA[passenger's gender, M - Male, F - Female, N - Prefer not to say]]></commentInRDBMS>
 <ownerDesignName>oo_logical</ownerDesignName>
 <engineerTo>
 <item key="E8E0ACFB-6C64-43E6-B673-B62A27389BDD" value="true"/>
 </engineerTo>
+<constraintName>chk_passengergender</constraintName>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
 <logicalDatatype>LOGDT025</logicalDatatype>
 <dataTypeSize>1</dataTypeSize>
+<listOfValues>
+<valueDef value="F" description="Female"/>
+<valueDef value="M" description="Male"/>
+<valueDef value="N" description="Prefer not to say"/>
+</listOfValues>
 <ownDataTypeParameters>1,,</ownDataTypeParameters>
 </Attribute>
 <Attribute name="passenger_dob" id="D76A2729-7BA5-0E3B-11FD-ADDCEA8A9D78">
