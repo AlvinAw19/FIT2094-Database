@@ -18,7 +18,7 @@
 <Attribute name="adr_id" id="4F629B44-EF60-7E58-D263-1215BD5D4D26">
 <createdBy>Alvin Aw</createdBy>
 <createdTime>2025-04-30 11:35:25 UTC</createdTime>
-<commentInRDBMS><![CDATA[address id (surrogate PK)]]></commentInRDBMS>
+<commentInRDBMS><![CDATA[Unique Identifier for address (surrogate PK)]]></commentInRDBMS>
 <ownerDesignName>oo_logical</ownerDesignName>
 <engineerTo>
 <item key="E8E0ACFB-6C64-43E6-B673-B62A27389BDD" value="true"/>
@@ -26,10 +26,10 @@
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
 <logicalDatatype>LOGDT019</logicalDatatype>
-<dataTypePrecision>5</dataTypePrecision>
-<ownDataTypeParameters>,5,</ownDataTypeParameters>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,7,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="street" id="33E3349E-92FC-E0AD-4021-2EFF83C005DF">
+<Attribute name="adr_street" id="33E3349E-92FC-E0AD-4021-2EFF83C005DF">
 <createdBy>Alvin Aw</createdBy>
 <createdTime>2025-04-29 17:43:00 UTC</createdTime>
 <commentInRDBMS><![CDATA[street]]></commentInRDBMS>
@@ -40,10 +40,10 @@
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
 <logicalDatatype>LOGDT024</logicalDatatype>
-<dataTypeSize>50</dataTypeSize>
-<ownDataTypeParameters>50,,</ownDataTypeParameters>
+<dataTypeSize>40</dataTypeSize>
+<ownDataTypeParameters>40,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="town" id="0759526A-8FA6-1B9B-8DB2-27BFB0FAA61F">
+<Attribute name="adr_town" id="0759526A-8FA6-1B9B-8DB2-27BFB0FAA61F">
 <createdBy>Alvin Aw</createdBy>
 <createdTime>2025-04-29 17:42:59 UTC</createdTime>
 <commentInRDBMS><![CDATA[town]]></commentInRDBMS>
@@ -57,7 +57,7 @@
 <dataTypeSize>30</dataTypeSize>
 <ownDataTypeParameters>30,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="postcode" id="153B8EA4-9414-315B-B0B2-37180BE87894">
+<Attribute name="adr_postcode" id="153B8EA4-9414-315B-B0B2-37180BE87894">
 <createdBy>Alvin Aw</createdBy>
 <createdTime>2025-04-29 17:42:59 UTC</createdTime>
 <commentInRDBMS><![CDATA[postcode]]></commentInRDBMS>
@@ -67,9 +67,9 @@
 </engineerTo>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
-<logicalDatatype>LOGDT019</logicalDatatype>
-<dataTypePrecision>4</dataTypePrecision>
-<ownDataTypeParameters>,4,</ownDataTypeParameters>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>4</dataTypeSize>
+<ownDataTypeParameters>4,,</ownDataTypeParameters>
 </Attribute>
 <Attribute name="country_code" id="CBB8DE1C-BA46-8511-173B-4980933779A4">
 <createdBy>Alvin Aw</createdBy>
@@ -108,9 +108,8 @@
 <engineerTo>
 <item key="E8E0ACFB-6C64-43E6-B673-B62A27389BDD" value="true"/>
 </engineerTo>
-<newElementsIDs>33E3349E-92FC-E0AD-4021-2EFF83C005DF,0759526A-8FA6-1B9B-8DB2-27BFB0FAA61F,153B8EA4-9414-315B-B0B2-37180BE87894,CBB8DE1C-BA46-8511-173B-4980933779A4</newElementsIDs>
+<newElementsIDs>0759526A-8FA6-1B9B-8DB2-27BFB0FAA61F,153B8EA4-9414-315B-B0B2-37180BE87894,CBB8DE1C-BA46-8511-173B-4980933779A4</newElementsIDs>
 <usedAttributes>
-<attributeRef>33E3349E-92FC-E0AD-4021-2EFF83C005DF</attributeRef>
 <attributeRef>0759526A-8FA6-1B9B-8DB2-27BFB0FAA61F</attributeRef>
 <attributeRef>153B8EA4-9414-315B-B0B2-37180BE87894</attributeRef>
 <attributeRef>CBB8DE1C-BA46-8511-173B-4980933779A4</attributeRef>

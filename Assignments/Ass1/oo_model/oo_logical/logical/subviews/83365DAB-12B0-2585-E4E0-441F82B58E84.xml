@@ -48,7 +48,7 @@
 </OView>
 <OView class="oracle.dbtools.crest.swingui.logical.TVEntity" oid="938037F4-19B1-F385-71C5-28784146E59D" otype="Entity" vid="78C63724-D92C-229B-530F-E6636EB48C43">
 <hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
-<bounds x="1095" y="631" width="118" height="65"/>
+<bounds x="1095" y="631" width="118" height="54"/>
 </OView>
 <OView class="oracle.dbtools.crest.swingui.logical.TVEntity" oid="983DB327-B085-2DBC-EA4A-03EC0CD3D0CE" otype="Entity" vid="9A42CCB8-A272-77BA-C233-772F64F75E4F">
 <hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
@@ -64,7 +64,7 @@
 </OView>
 <OView class="oracle.dbtools.crest.swingui.logical.TVEntity" oid="E3EDEF5E-1042-2EA9-0E89-A4C78B0C582D" otype="Entity" vid="569E9700-04F1-C7F1-8EB1-2DC6EBD0A284">
 <hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
-<bounds x="515" y="287" width="106" height="82"/>
+<bounds x="515" y="287" width="143" height="82"/>
 </OView>
 </objectViews>
 <connectors>
@@ -322,8 +322,8 @@
 <noForegroundColor>true</noForegroundColor>
 </targetLabel>
 <points>
-<point x="638" y="136"/>
-<point x="823" y="136"/>
+<point x="638" y="130"/>
+<point x="823" y="130"/>
 </points>
 </Connector>
 <Connector class="oracle.dbtools.crest.swingui.logical.TVRelation" oid="CA9D0182-E342-8064-C354-01398227DD23" otype="Relation" vid_source="8955BB09-52CA-D286-0FD9-7C5F33113A2D" vid_target="569E9700-04F1-C7F1-8EB1-2DC6EBD0A284">
@@ -353,19 +353,19 @@
 <lineWidth>1</lineWidth>
 <sourceLabel class="oracle.dbtools.crest.model.design.Label">
 <site>0</site>
-<labelBounds x="719" y="312" width="72" height="30"/>
+<labelBounds x="768" y="312" width="23" height="30"/>
 <noBackgroundColor>true</noBackgroundColor>
 <noForegroundColor>true</noForegroundColor>
 </sourceLabel>
 <targetLabel class="oracle.dbtools.crest.model.design.Label">
 <site>2</site>
-<labelBounds x="695" y="345" width="18" height="30"/>
+<labelBounds x="668" y="345" width="18" height="30"/>
 <noBackgroundColor>true</noBackgroundColor>
 <noForegroundColor>true</noForegroundColor>
 </targetLabel>
 <points>
 <point x="797" y="342"/>
-<point x="621" y="342"/>
+<point x="658" y="342"/>
 </points>
 </Connector>
 </connectors>

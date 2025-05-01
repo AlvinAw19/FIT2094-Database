@@ -1,5 +1,5 @@
 <?xml version = '1.0' encoding = 'UTF-8'?>
-<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="port_cruiseport_fk" directorySegmentName="seg_0" id="CA9D0182-E342-8064-C354-01398227DD23">
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="port_itinerary_fk" directorySegmentName="seg_0" id="CA9D0182-E342-8064-C354-01398227DD23">
 <createdBy>Alvin Aw</createdBy>
 <createdTime>2025-04-30 05:53:04 UTC</createdTime>
 <ownerDesignName>oo_logical</ownerDesignName>

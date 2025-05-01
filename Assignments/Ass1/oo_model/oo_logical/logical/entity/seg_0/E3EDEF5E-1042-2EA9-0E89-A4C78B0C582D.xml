@@ -1,5 +1,5 @@
 <?xml version = '1.0' encoding = 'UTF-8'?>
-<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="E3EDEF5E-1042-2EA9-0E89-A4C78B0C582D" name="CRUISE_PORT">
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="E3EDEF5E-1042-2EA9-0E89-A4C78B0C582D" name="ITINERARY">
 <createdBy>Alvin Aw</createdBy>
 <createdTime>2025-04-30 05:21:56 UTC</createdTime>
 <ownerDesignName>oo_logical</ownerDesignName>
@@ -31,7 +31,7 @@
 <dataTypePrecision>5</dataTypePrecision>
 <ownDataTypeParameters>,5,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="datetime" id="B0C1C916-0A49-E013-8ED2-FD028DDC9F60">
+<Attribute name="itinerary_datetime" id="B0C1C916-0A49-E013-8ED2-FD028DDC9F60">
 <createdBy>Alvin Aw</createdBy>
 <createdTime>2025-04-30 05:47:26 UTC</createdTime>
 <commentInRDBMS><![CDATA[date and time the cruise departs or arrives]]></commentInRDBMS>
@@ -44,7 +44,7 @@
 <logicalDatatype>LOGDT008</logicalDatatype>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="dep_arr" id="04A41162-A8A1-CDCA-2643-D10B94409A59">
+<Attribute name="cruise_dep_arr" id="04A41162-A8A1-CDCA-2643-D10B94409A59">
 <createdBy>Alvin Aw</createdBy>
 <createdTime>2025-04-30 05:33:04 UTC</createdTime>
 <commentInRDBMS><![CDATA[departure or arrival time at the port, arrive - time cruise arriving the port, depart - time cruise depart from the port]]></commentInRDBMS>

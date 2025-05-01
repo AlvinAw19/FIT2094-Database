@@ -45,7 +45,7 @@
 <dataTypePrecision>5</dataTypePrecision>
 <ownDataTypeParameters>,5,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="cabin_capacity" id="0A19F0F5-040D-12B7-7809-586FA255336C">
+<Attribute name="cabin_sleep_cap" id="0A19F0F5-040D-12B7-7809-586FA255336C">
 <createdBy>Alvin Aw</createdBy>
 <createdTime>2025-04-29 16:25:45 UTC</createdTime>
 <commentInRDBMS><![CDATA[cabin's sleeping capacity]]></commentInRDBMS>

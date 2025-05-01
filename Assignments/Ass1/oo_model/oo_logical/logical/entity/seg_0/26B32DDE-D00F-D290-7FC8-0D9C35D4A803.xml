@@ -86,7 +86,7 @@
 <dataTypePrecision>5</dataTypePrecision>
 <ownDataTypeParameters>,5,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="cost_per_pax" id="EFDE677F-E616-1811-3176-FB66F35FE3B3">
+<Attribute name="cruise_cost_per_pax" id="EFDE677F-E616-1811-3176-FB66F35FE3B3">
 <createdBy>Alvin Aw</createdBy>
 <createdTime>2025-04-30 04:54:18 UTC</createdTime>
 <commentInRDBMS><![CDATA[cruise cost per person]]></commentInRDBMS>

@@ -1,5 +1,5 @@
 <?xml version = '1.0' encoding = 'UTF-8'?>
-<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="cruise_cruiseport_fk" directorySegmentName="seg_0" id="CB5AE34F-3C5B-10B3-6B61-C1973D7FCC5A">
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="cruise_itinerary_fk" directorySegmentName="seg_0" id="CB5AE34F-3C5B-10B3-6B61-C1973D7FCC5A">
 <createdBy>Alvin Aw</createdBy>
 <createdTime>2025-04-30 05:44:58 UTC</createdTime>
 <ownerDesignName>oo_logical</ownerDesignName>
@@ -8,7 +8,7 @@
 </engineerTo>
 <sourcePk>F55AE387-F883-7A46-9ADF-F6A453BFB246</sourcePk>
 <identifying>true</identifying>
-<nameOnSource>has itinerary</nameOnSource>
+<nameOnSource>has</nameOnSource>
 <nameOnTarget> </nameOnTarget>
 <optionalSource>true</optionalSource>
 <optionalTarget>false</optionalTarget>

@@ -70,7 +70,7 @@
 <dataTypePrecision>6</dataTypePrecision>
 <ownDataTypeParameters>,6,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="ship_capacity" id="2EE147BF-FAFB-AA4A-8359-FCEE636618CA">
+<Attribute name="ship_max_guest_cap" id="2EE147BF-FAFB-AA4A-8359-FCEE636618CA">
 <createdBy>Alvin Aw</createdBy>
 <createdTime>2025-04-29 16:15:29 UTC</createdTime>
 <commentInRDBMS><![CDATA[the ship maximum guest capacity]]></commentInRDBMS>
