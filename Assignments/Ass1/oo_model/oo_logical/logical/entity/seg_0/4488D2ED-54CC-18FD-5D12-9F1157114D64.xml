@@ -59,26 +59,6 @@
 <dataTypeSize>20</dataTypeSize>
 <ownDataTypeParameters>20,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="passenger_gender" id="CE22AD87-2B94-8116-1E84-ECA6C214CC01">
-<createdBy>Alvin Aw</createdBy>
-<createdTime>2025-04-29 16:48:03 UTC</createdTime>
-<commentInRDBMS><![CDATA[passenger's gender, M - Male, F - Female, N - Prefer not to say]]></commentInRDBMS>
-<ownerDesignName>oo_logical</ownerDesignName>
-<engineerTo>
-<item key="E8E0ACFB-6C64-43E6-B673-B62A27389BDD" value="true"/>
-</engineerTo>
-<constraintName>chk_passengergender</constraintName>
-<useDomainConstraints>false</useDomainConstraints>
-<use>1</use>
-<logicalDatatype>LOGDT025</logicalDatatype>
-<dataTypeSize>1</dataTypeSize>
-<listOfValues>
-<valueDef value="F" description="Female"/>
-<valueDef value="M" description="Male"/>
-<valueDef value="N" description="Prefer not to say"/>
-</listOfValues>
-<ownDataTypeParameters>1,,</ownDataTypeParameters>
-</Attribute>
 <Attribute name="passenger_dob" id="D76A2729-7BA5-0E3B-11FD-ADDCEA8A9D78">
 <createdBy>Alvin Aw</createdBy>
 <createdTime>2025-04-29 16:48:13 UTC</createdTime>
@@ -124,10 +104,10 @@
 <dataTypePrecision>5</dataTypePrecision>
 <ownDataTypeParameters>,5,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="adr_no" id="2F2A20B8-9752-C2DC-B475-6496BD36D19D">
+<Attribute name="adr_id" id="2F2A20B8-9752-C2DC-B475-6496BD36D19D">
 <createdBy>Alvin Aw</createdBy>
 <createdTime>2025-04-30 11:35:57 UTC</createdTime>
-<commentInRDBMS><![CDATA[address number (surrogate PK)]]></commentInRDBMS>
+<commentInRDBMS><![CDATA[address id (surrogate PK)]]></commentInRDBMS>
 <generatorID>7ADD6CAE-B8D8-61B3-7BB2-6581778B12A3</generatorID>
 <ownerDesignName>oo_logical</ownerDesignName>
 <engineerTo>
@@ -139,6 +119,22 @@
 <logicalDatatype>LOGDT019</logicalDatatype>
 <dataTypePrecision>5</dataTypePrecision>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="gender_id" id="BBB3B380-CDA2-5914-BE17-5B4596703B49">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-05-01 04:58:31 UTC</createdTime>
+<commentInRDBMS><![CDATA[gender id]]></commentInRDBMS>
+<generatorID>A3365804-A90D-D146-D3D4-C5B4975B2651</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="E8E0ACFB-6C64-43E6-B673-B62A27389BDD" value="true"/>
+</engineerTo>
+<referedAttribute>15A5C891-FD53-7288-16DD-F315E4FAAE9A</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>2</dataTypePrecision>
+<ownDataTypeParameters>,2,</ownDataTypeParameters>
 </Attribute>
 </attributes>
 <identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">

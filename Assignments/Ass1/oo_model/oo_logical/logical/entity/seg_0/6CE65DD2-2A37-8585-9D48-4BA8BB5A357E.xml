@@ -15,10 +15,10 @@
 <minVolumes>0</minVolumes>
 <normalForm>Third</normalForm>
 <attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
-<Attribute name="adr_no" id="4F629B44-EF60-7E58-D263-1215BD5D4D26">
+<Attribute name="adr_id" id="4F629B44-EF60-7E58-D263-1215BD5D4D26">
 <createdBy>Alvin Aw</createdBy>
 <createdTime>2025-04-30 11:35:25 UTC</createdTime>
-<commentInRDBMS><![CDATA[address number (surrogate PK)]]></commentInRDBMS>
+<commentInRDBMS><![CDATA[address id (surrogate PK)]]></commentInRDBMS>
 <ownerDesignName>oo_logical</ownerDesignName>
 <engineerTo>
 <item key="E8E0ACFB-6C64-43E6-B673-B62A27389BDD" value="true"/>
