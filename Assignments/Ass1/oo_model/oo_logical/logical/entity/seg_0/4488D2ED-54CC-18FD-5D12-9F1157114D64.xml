@@ -26,8 +26,8 @@
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
 <logicalDatatype>LOGDT019</logicalDatatype>
-<dataTypePrecision>5</dataTypePrecision>
-<ownDataTypeParameters>,5,</ownDataTypeParameters>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,7,</ownDataTypeParameters>
 </Attribute>
 <Attribute name="passenger_fname" id="90E9ECE8-48D4-7047-405F-258C4745AE79">
 <createdBy>Alvin Aw</createdBy>
@@ -101,13 +101,13 @@
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
 <logicalDatatype>LOGDT019</logicalDatatype>
-<dataTypePrecision>5</dataTypePrecision>
+<dataTypePrecision>7</dataTypePrecision>
 <ownDataTypeParameters>,5,</ownDataTypeParameters>
 </Attribute>
 <Attribute name="adr_id" id="2F2A20B8-9752-C2DC-B475-6496BD36D19D">
 <createdBy>Alvin Aw</createdBy>
 <createdTime>2025-04-30 11:35:57 UTC</createdTime>
-<commentInRDBMS><![CDATA[address id (surrogate PK)]]></commentInRDBMS>
+<commentInRDBMS><![CDATA[Unique Identifier for address (surrogate PK)]]></commentInRDBMS>
 <generatorID>7ADD6CAE-B8D8-61B3-7BB2-6581778B12A3</generatorID>
 <ownerDesignName>oo_logical</ownerDesignName>
 <engineerTo>
@@ -117,8 +117,8 @@
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
 <logicalDatatype>LOGDT019</logicalDatatype>
-<dataTypePrecision>5</dataTypePrecision>
-<ownDataTypeParameters>,,</ownDataTypeParameters>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,7,</ownDataTypeParameters>
 </Attribute>
 <Attribute name="gender_id" id="BBB3B380-CDA2-5914-BE17-5B4596703B49">
 <createdBy>Alvin Aw</createdBy>

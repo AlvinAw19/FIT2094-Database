@@ -67,9 +67,9 @@
 </engineerTo>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
-<logicalDatatype>LOGDT025</logicalDatatype>
-<dataTypeSize>4</dataTypeSize>
-<ownDataTypeParameters>4,,</ownDataTypeParameters>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>7</dataTypeSize>
+<ownDataTypeParameters>7,,</ownDataTypeParameters>
 </Attribute>
 <Attribute name="country_code" id="CBB8DE1C-BA46-8511-173B-4980933779A4">
 <createdBy>Alvin Aw</createdBy>
@@ -83,8 +83,8 @@
 <referedAttribute>7764B04A-F02A-1B49-D868-18E456DB96AD</referedAttribute>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
-<logicalDatatype>LOGDT019</logicalDatatype>
-<dataTypePrecision>3</dataTypePrecision>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>3</dataTypeSize>
 <ownDataTypeParameters>,3,</ownDataTypeParameters>
 </Attribute>
 </attributes>
@@ -108,10 +108,9 @@
 <engineerTo>
 <item key="E8E0ACFB-6C64-43E6-B673-B62A27389BDD" value="true"/>
 </engineerTo>
-<newElementsIDs>0759526A-8FA6-1B9B-8DB2-27BFB0FAA61F,153B8EA4-9414-315B-B0B2-37180BE87894,CBB8DE1C-BA46-8511-173B-4980933779A4</newElementsIDs>
+<newElementsIDs>0759526A-8FA6-1B9B-8DB2-27BFB0FAA61F,CBB8DE1C-BA46-8511-173B-4980933779A4</newElementsIDs>
 <usedAttributes>
 <attributeRef>0759526A-8FA6-1B9B-8DB2-27BFB0FAA61F</attributeRef>
-<attributeRef>153B8EA4-9414-315B-B0B2-37180BE87894</attributeRef>
 <attributeRef>CBB8DE1C-BA46-8511-173B-4980933779A4</attributeRef>
 </usedAttributes>
 </identifier>

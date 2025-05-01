@@ -1,0 +1,108 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="9396264E-E2F4-5E66-606F-435D01A59A65" name="PORT">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-05-01 08:04:13 UTC</createdTime>
+<generatorID>CD22F902-2DF5-AB91-092C-E4627D1CB4A4</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="port_code" id="84909B53-3211-2621-B988-043F17571DB9">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-05-01 08:04:13 UTC</createdTime>
+<commentInRDBMS><![CDATA[port code]]></commentInRDBMS>
+<generatorID>AF1A0369-6E42-429B-54AC-A6A26EA7DFB6</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>5</dataTypeSize>
+<ownDataTypeParameters>5,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="port_name" id="992104B2-6461-B4B3-F164-E04F286216F3">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-05-01 08:04:13 UTC</createdTime>
+<commentInRDBMS><![CDATA[port name]]></commentInRDBMS>
+<generatorID>44856561-454D-301E-7642-EC4BB2EBF35D</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20</dataTypeSize>
+<ownDataTypeParameters>20,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="port_lat" id="5C7ADB27-B917-026F-21CD-FFB5124C2FAE">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-05-01 08:04:13 UTC</createdTime>
+<commentInRDBMS><![CDATA[port latitude]]></commentInRDBMS>
+<generatorID>75A907B3-AA55-77F7-4E90-309FE11965A3</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>8</dataTypePrecision>
+<dataTypeScale>6</dataTypeScale>
+<ownDataTypeParameters>,8,6</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="port_lng" id="ABF24F5B-FB91-46CF-6E52-29EE32EA515E">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-05-01 08:04:13 UTC</createdTime>
+<commentInRDBMS><![CDATA[port longitude]]></commentInRDBMS>
+<generatorID>A003DB73-B19F-6291-04FA-0217DC48A839</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>9</dataTypePrecision>
+<dataTypeScale>6</dataTypeScale>
+<ownDataTypeParameters>,9,6</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="country_code" id="D3AB47CB-5749-46F0-28E9-3E9CBF0217B4">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-05-01 08:04:13 UTC</createdTime>
+<commentInRDBMS><![CDATA[country code]]></commentInRDBMS>
+<generatorID>62A0A587-8F60-DBB1-6368-029A53160DCD</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>3</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="951B8301-FB4D-2FA9-27A1-9FD2937F1951" referredColumn="DE9CE3B9-D4DC-9DED-B474-3098B8E87D50"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="3C51B8DB-39E3-7206-7A81-13DC9A668BEF" name="PORT_PK">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-05-01 08:04:13 UTC</createdTime>
+<generatorID>DC34B370-0BD8-F0B2-931A-40FE67D7D2B6</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="84909B53-3211-2621-B988-043F17571DB9"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="90B7BCB7-A064-D63C-479B-51280104A4DF" name="country_port_fk">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-05-01 08:04:13 UTC</createdTime>
+<generatorID>424E4100-743D-1AB6-10CB-D4C920E870CC</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="D3AB47CB-5749-46F0-28E9-3E9CBF0217B4"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>
