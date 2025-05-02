@@ -9,8 +9,8 @@
 <sourcePk>E1688002-A6EC-0CBD-7426-06EDA9197B1E</sourcePk>
 <targetPk>8FDE1A21-D04B-1E55-84C0-7C5064EC089C</targetPk>
 <identifying>false</identifying>
-<nameOnSource>lives at</nameOnSource>
-<nameOnTarget> </nameOnTarget>
+<nameOnSource> </nameOnSource>
+<nameOnTarget>lived by</nameOnTarget>
 <optionalSource>false</optionalSource>
 <optionalTarget>false</optionalTarget>
 <sourceCardinality>*</sourceCardinality>

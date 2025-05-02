@@ -9,8 +9,8 @@
 <sourcePk>3F281083-7B70-1277-E63D-7A214357FBE4</sourcePk>
 <targetPk>67573D8B-14C1-B420-E435-9C74AC948060</targetPk>
 <identifying>false</identifying>
-<nameOnSource>registered in</nameOnSource>
-<nameOnTarget> </nameOnTarget>
+<nameOnSource> </nameOnSource>
+<nameOnTarget>has</nameOnTarget>
 <optionalSource>false</optionalSource>
 <optionalTarget>true</optionalTarget>
 <sourceCardinality>*</sourceCardinality>

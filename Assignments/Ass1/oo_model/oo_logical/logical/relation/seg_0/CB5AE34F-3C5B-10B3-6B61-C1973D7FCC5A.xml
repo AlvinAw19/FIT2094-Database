@@ -10,7 +10,7 @@
 <identifying>true</identifying>
 <nameOnSource>has</nameOnSource>
 <nameOnTarget> </nameOnTarget>
-<optionalSource>true</optionalSource>
+<optionalSource>false</optionalSource>
 <optionalTarget>false</optionalTarget>
 <sourceCardinality>1</sourceCardinality>
 <sourceEntity>26B32DDE-D00F-D290-7FC8-0D9C35D4A803</sourceEntity>

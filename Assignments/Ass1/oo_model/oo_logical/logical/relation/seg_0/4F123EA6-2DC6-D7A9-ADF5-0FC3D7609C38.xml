@@ -8,8 +8,8 @@
 </engineerTo>
 <targetPk>3F281083-7B70-1277-E63D-7A214357FBE4</targetPk>
 <identifying>false</identifying>
-<nameOnSource>uses</nameOnSource>
-<nameOnTarget> </nameOnTarget>
+<nameOnSource> </nameOnSource>
+<nameOnTarget>used for</nameOnTarget>
 <optionalSource>false</optionalSource>
 <optionalTarget>true</optionalTarget>
 <sourceCardinality>*</sourceCardinality>
