@@ -2,7 +2,6 @@ SQL>
 SQL> --student id: 33520089
 SQL> --student name: Aw Shen Yang
 SQL> 
-SQL> 
 SQL> DROP TABLE ADDRESS CASCADE CONSTRAINTS 
   2  ;
 
@@ -123,7 +122,7 @@ Table ADDRESS altered.
 
 SQL> 
 SQL> ALTER TABLE ADDRESS 
-  2      ADD CONSTRAINT ADDRESS_NK UNIQUE ( adr_town , country_code ) ;
+  2      ADD CONSTRAINT ADDRESS_NK UNIQUE ( adr_town , country_code , adr_postcode , adr_street ) ;
 
 Table ADDRESS altered.
 
@@ -858,4 +857,4 @@ SQL> -- ERRORS                                   0
 SQL> -- WARNINGS                                 0
 SQL> 
 SQL> 
-SQL> SPOOL off
+SQL> spool off
