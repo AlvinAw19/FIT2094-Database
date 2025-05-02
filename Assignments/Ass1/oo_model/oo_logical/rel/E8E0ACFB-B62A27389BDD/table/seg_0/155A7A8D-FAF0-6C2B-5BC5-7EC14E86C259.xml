@@ -1,0 +1,101 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="155A7A8D-FAF0-6C2B-5BC5-7EC14E86C259" name="CABIN">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-05-02 08:28:34 UTC</createdTime>
+<generatorID>983DB327-B085-2DBC-EA4A-03EC0CD3D0CE</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="cabin_no" id="7733CFBB-0A53-A817-7F9E-10EE4C5B2C6E">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-05-02 08:28:34 UTC</createdTime>
+<commentInRDBMS><![CDATA[cabin number]]></commentInRDBMS>
+<generatorID>7D4EC8C3-2239-4F70-17CB-4A9313A5BF8F</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>5</dataTypeSize>
+<ownDataTypeParameters>5,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="ship_code" id="46116A34-AC58-8C21-34DF-1E800C5244FB">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-05-02 08:28:34 UTC</createdTime>
+<commentInRDBMS><![CDATA[ship code]]></commentInRDBMS>
+<generatorID>94D97569-2103-04C8-3E40-B5F9E7DD60E0</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>5</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="7C0818F3-7C99-F553-BAB2-65C0D1687D26" referredColumn="243C8548-D769-B216-61B8-1D0651F77BC2"/>
+</associations>
+</Column>
+<Column name="cabin_sleep_cap" id="0FB1D2C8-DF83-81C4-0F9D-4B9B9BBDD2B9">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-05-02 08:28:34 UTC</createdTime>
+<commentInRDBMS><![CDATA[cabin's sleeping capacity]]></commentInRDBMS>
+<generatorID>0A19F0F5-040D-12B7-7809-586FA255336C</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>2</dataTypePrecision>
+<ownDataTypeParameters>,2,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="cabin_class" id="A2C7823F-9995-ACF7-9D1C-89DD4E1712EA">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-05-02 08:28:34 UTC</createdTime>
+<commentInRDBMS><![CDATA[cabin's class, I - Interior, O - Ocean view, B - Balcony, S- Suite ]]></commentInRDBMS>
+<generatorID>8D48A8E2-3E30-E662-1371-5A3225917EC4</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<constraintName>chk_cabinclass</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>1</dataTypeSize>
+<listOfValues>
+<valueDef value="B" description="Balcony"/>
+<valueDef value="I" description="Interior"/>
+<valueDef value="O" description="Ocean View"/>
+<valueDef value="S" description="Suite"/>
+</listOfValues>
+<ownDataTypeParameters>1,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="34A31CB7-D8D4-FFA4-966A-DB507B5F5ECB" name="CABIN_PK">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-05-02 08:28:34 UTC</createdTime>
+<generatorID>BD0D47CA-6873-6150-09B5-28248F35947D</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="7733CFBB-0A53-A817-7F9E-10EE4C5B2C6E"/>
+<colUsage columnID="46116A34-AC58-8C21-34DF-1E800C5244FB"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="62E83990-D1D3-398A-C8E9-54027486C661" name="ship_cabin_fk">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-05-02 08:28:34 UTC</createdTime>
+<generatorID>09C89D19-CE75-9B01-E9EA-C021A6C258C9</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="46116A34-AC58-8C21-34DF-1E800C5244FB"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

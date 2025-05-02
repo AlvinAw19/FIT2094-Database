@@ -1,0 +1,52 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="0CB8D532-8405-CD1B-E2BD-236E7FD02392" name="GENDER">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-05-02 08:28:34 UTC</createdTime>
+<generatorID>938037F4-19B1-F385-71C5-28784146E59D</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="gender_id" id="448511F7-C971-A9AD-42DE-D2416785D10C">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-05-02 08:28:34 UTC</createdTime>
+<commentInRDBMS><![CDATA[gender id]]></commentInRDBMS>
+<generatorID>15A5C891-FD53-7288-16DD-F315E4FAAE9A</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>2</dataTypePrecision>
+<ownDataTypeParameters>,2,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="gender_desc" id="DF82649F-61A6-E6AE-0A34-07287540838B">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-05-02 08:28:34 UTC</createdTime>
+<commentInRDBMS><![CDATA[gender description]]></commentInRDBMS>
+<generatorID>AEDA44D6-937A-96D8-313D-16675C951AE7</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20</dataTypeSize>
+<ownDataTypeParameters>20,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="0B6EE3AF-692F-7F7C-EAEB-EC268DC41079" name="GENDER_PK">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-05-02 08:28:34 UTC</createdTime>
+<generatorID>E3797BC1-3DC6-CF0E-D854-0A171EF461BF</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="448511F7-C971-A9AD-42DE-D2416785D10C"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

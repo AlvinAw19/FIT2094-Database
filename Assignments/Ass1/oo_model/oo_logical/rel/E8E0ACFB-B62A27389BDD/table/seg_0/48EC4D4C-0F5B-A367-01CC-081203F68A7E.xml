@@ -1,0 +1,146 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="48EC4D4C-0F5B-A367-01CC-081203F68A7E" name="SHIP">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-05-02 08:28:34 UTC</createdTime>
+<generatorID>4E42BE37-403D-2314-8269-6615BC2383E7</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="ship_code" id="243C8548-D769-B216-61B8-1D0651F77BC2">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-05-02 08:28:34 UTC</createdTime>
+<commentInRDBMS><![CDATA[ship code]]></commentInRDBMS>
+<generatorID>7987DC8C-40F2-0B4E-DF90-999B0B7BF845</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>5</dataTypePrecision>
+<ownDataTypeParameters>,5,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="ship_name" id="B1BB668F-819B-5B0C-9C7B-4EA4377D6848">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-05-02 08:28:34 UTC</createdTime>
+<commentInRDBMS><![CDATA[ship name]]></commentInRDBMS>
+<generatorID>6A9CF2E7-62A1-0191-EE97-E5E41F3911C7</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30</dataTypeSize>
+<ownDataTypeParameters>30,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="ship_date_com" id="FFAF814F-8337-20B4-C4DF-3399BA05DA38">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-05-02 08:28:34 UTC</createdTime>
+<commentInRDBMS><![CDATA[the date the ship was commissioned]]></commentInRDBMS>
+<generatorID>61CED37B-A503-8F15-FD3E-49790BF29608</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="ship_tonnage" id="D25A1195-A98F-86BD-4E88-998ABCB53836">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-05-02 08:28:34 UTC</createdTime>
+<commentInRDBMS><![CDATA[ship tonnage]]></commentInRDBMS>
+<generatorID>B6599710-E75F-0476-6519-D6127301BD66</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>6</dataTypePrecision>
+<ownDataTypeParameters>,6,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="ship_max_guest_cap" id="A40A3B6F-D605-C89D-510A-A4B4C3A41DB0">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-05-02 08:28:34 UTC</createdTime>
+<commentInRDBMS><![CDATA[the ship maximum guest capacity]]></commentInRDBMS>
+<generatorID>2EE147BF-FAFB-AA4A-8359-FCEE636618CA</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>5</dataTypePrecision>
+<ownDataTypeParameters>,5,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="op_id" id="BF4E914B-E614-B973-31D0-CC32BA6A7562">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-05-02 08:28:34 UTC</createdTime>
+<commentInRDBMS><![CDATA[operator ID]]></commentInRDBMS>
+<generatorID>F0EE618E-A32A-FFED-1FBE-8D066532E16B</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>5</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="494A4E05-3C5F-FEF8-5D0C-5D82D6DA9C68" referredColumn="EBBD497D-D2C7-DDAC-3549-2A782548B579"/>
+</associations>
+</Column>
+<Column name="country_code" id="38537078-42B0-390B-2220-FE92DDFB5226">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-05-02 08:28:34 UTC</createdTime>
+<commentInRDBMS><![CDATA[country code]]></commentInRDBMS>
+<generatorID>DC41B3E1-F1B2-A22E-AADA-8B32FD4A7E4F</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>3</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="312ABFB5-46F1-EBE2-C479-6A829472AD3A" referredColumn="1D1F77C5-0B1A-7811-D78E-92E582E6ECDE"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="D32F02AE-2A18-E7EA-39ED-9F3B8866C166" name="SHIP_PK">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-05-02 08:28:34 UTC</createdTime>
+<generatorID>3F281083-7B70-1277-E63D-7A214357FBE4</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="243C8548-D769-B216-61B8-1D0651F77BC2"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="D4CE76E9-6B72-F89D-B924-133E8B3EBF52" name="operator_ship_fk">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-05-02 08:28:34 UTC</createdTime>
+<generatorID>C371D944-3192-DB69-0F3D-9F3C5F094688</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="BF4E914B-E614-B973-31D0-CC32BA6A7562"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="D7AE5EC6-E1B4-8628-975F-5F976632BE6D" name="ship_country_fk">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-05-02 08:28:34 UTC</createdTime>
+<generatorID>38CE160C-B562-15D0-9975-0B5648EEAA65</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="38537078-42B0-390B-2220-FE92DDFB5226"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

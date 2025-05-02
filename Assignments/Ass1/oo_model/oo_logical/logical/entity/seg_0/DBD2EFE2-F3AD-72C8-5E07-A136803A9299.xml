@@ -15,7 +15,7 @@
 <minVolumes>0</minVolumes>
 <normalForm>Third</normalForm>
 <attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
-<Attribute name="operator_id" id="0E1C0BBB-1D11-7060-A2C9-8A7397BACDD0">
+<Attribute name="op_id" id="0E1C0BBB-1D11-7060-A2C9-8A7397BACDD0">
 <createdBy>Alvin Aw</createdBy>
 <createdTime>2025-04-29 15:52:28 UTC</createdTime>
 <commentInRDBMS><![CDATA[operator ID]]></commentInRDBMS>
@@ -29,7 +29,7 @@
 <dataTypePrecision>5</dataTypePrecision>
 <ownDataTypeParameters>,5,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="company_name" id="D90D3051-A162-7741-0C8F-A53397D6C8D1">
+<Attribute name="op_company_name" id="D90D3051-A162-7741-0C8F-A53397D6C8D1">
 <createdBy>Alvin Aw</createdBy>
 <createdTime>2025-04-29 16:08:25 UTC</createdTime>
 <commentInRDBMS><![CDATA[company name]]></commentInRDBMS>
@@ -43,7 +43,7 @@
 <dataTypeSize>20</dataTypeSize>
 <ownDataTypeParameters>20,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="ceo_lname" id="B26A0D28-618B-868F-5F92-4314E5587CDB">
+<Attribute name="op_ceo_lname" id="B26A0D28-618B-868F-5F92-4314E5587CDB">
 <createdBy>Alvin Aw</createdBy>
 <createdTime>2025-04-29 16:12:07 UTC</createdTime>
 <commentInRDBMS><![CDATA[chief executive officer last name]]></commentInRDBMS>
@@ -58,7 +58,7 @@
 <dataTypeSize>20</dataTypeSize>
 <ownDataTypeParameters>20,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="ceo_fname" id="491023D3-5D37-9E0D-20F2-393EFA23CF23">
+<Attribute name="op_ceo_fname" id="491023D3-5D37-9E0D-20F2-393EFA23CF23">
 <createdBy>Alvin Aw</createdBy>
 <createdTime>2025-04-30 12:05:03 UTC</createdTime>
 <commentInRDBMS><![CDATA[ceo first name]]></commentInRDBMS>

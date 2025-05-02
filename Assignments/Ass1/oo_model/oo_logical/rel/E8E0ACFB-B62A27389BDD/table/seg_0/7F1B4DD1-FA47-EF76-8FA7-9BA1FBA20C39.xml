@@ -1,0 +1,178 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="7F1B4DD1-FA47-EF76-8FA7-9BA1FBA20C39" name="PASSENGER">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-05-02 08:28:34 UTC</createdTime>
+<generatorID>4488D2ED-54CC-18FD-5D12-9F1157114D64</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="pas_id" id="8DC33C48-FADC-2C29-C7F2-36D9A7F82DA1">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-05-02 08:28:34 UTC</createdTime>
+<commentInRDBMS><![CDATA[passenger id]]></commentInRDBMS>
+<generatorID>C369A442-0038-EB77-4340-DC1223606323</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,7,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="pas_fname" id="BCE0D3FE-503E-4516-B122-F837A8E2F3F8">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-05-02 08:28:34 UTC</createdTime>
+<commentInRDBMS><![CDATA[passenger's first name]]></commentInRDBMS>
+<generatorID>90E9ECE8-48D4-7047-405F-258C4745AE79</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20</dataTypeSize>
+<ownDataTypeParameters>20,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="pas_lname" id="6473480B-E010-5158-2F3E-B7BC6663209C">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-05-02 08:28:34 UTC</createdTime>
+<commentInRDBMS><![CDATA[passenger's last name]]></commentInRDBMS>
+<generatorID>18927F6B-863A-2684-E2A9-33362C15BEE6</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20</dataTypeSize>
+<ownDataTypeParameters>20,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="pas_dob" id="0E9B2980-9B89-D2CC-4283-05DE75549B45">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-05-02 08:28:34 UTC</createdTime>
+<commentInRDBMS><![CDATA[passenger date of birth]]></commentInRDBMS>
+<generatorID>D76A2729-7BA5-0E3B-11FD-ADDCEA8A9D78</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="pas_phone_no" id="3BEAF741-3009-086F-4700-3451EC26E378">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-05-02 08:28:34 UTC</createdTime>
+<commentInRDBMS><![CDATA[passenger phone number]]></commentInRDBMS>
+<generatorID>26E55321-0A8D-FE48-4AC7-2799E8622656</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="pas_guardian_id" id="3ECBAE5D-8F8E-EC6C-5696-87C799C21BEE">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-05-02 08:28:34 UTC</createdTime>
+<commentInRDBMS><![CDATA[passenger id]]></commentInRDBMS>
+<generatorID>F62F9AD9-F782-9E57-60C6-8C680D80B488</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="B7E3E605-EA19-B1D9-4A3D-B26392D95739" referredColumn="8DC33C48-FADC-2C29-C7F2-36D9A7F82DA1"/>
+</associations>
+</Column>
+<Column name="adr_id" id="48EE3405-8242-D7A7-BCEE-1FE5D033664B">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-05-02 08:28:34 UTC</createdTime>
+<commentInRDBMS><![CDATA[Unique Identifier for address (surrogate PK)]]></commentInRDBMS>
+<generatorID>2F2A20B8-9752-C2DC-B475-6496BD36D19D</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="9668C295-EE9D-3A8A-992E-EF12483A2116" referredColumn="A524036D-E612-96D9-20DD-04196273B47C"/>
+</associations>
+</Column>
+<Column name="gender_id" id="70DE6F04-C6E6-7648-1698-8E798E8AE575">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-05-02 08:28:34 UTC</createdTime>
+<commentInRDBMS><![CDATA[gender id]]></commentInRDBMS>
+<generatorID>BBB3B380-CDA2-5914-BE17-5B4596703B49</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>2</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="54F24B6E-0395-F822-D4E4-522E6060B0C2" referredColumn="448511F7-C971-A9AD-42DE-D2416785D10C"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="98EA0559-4EE8-898F-25AE-B60CC6E81D7C" name="PASSENGER_PK">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-05-02 08:28:34 UTC</createdTime>
+<generatorID>E1688002-A6EC-0CBD-7426-06EDA9197B1E</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="8DC33C48-FADC-2C29-C7F2-36D9A7F82DA1"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="628287A9-F72C-2C41-0142-0D2C8844CB62" name="gender_passenger_fk">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-05-02 08:28:34 UTC</createdTime>
+<generatorID>A3365804-A90D-D146-D3D4-C5B4975B2651</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="70DE6F04-C6E6-7648-1698-8E798E8AE575"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="FDB71469-AD04-FB28-6785-3AF723E35EBB" name="passenger_address_fk">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-05-02 08:28:34 UTC</createdTime>
+<generatorID>7ADD6CAE-B8D8-61B3-7BB2-6581778B12A3</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="48EE3405-8242-D7A7-BCEE-1FE5D033664B"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="021C97D0-0D30-EE0D-8C76-475B26413BF3" name="passenger_passengerguardian_fk">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-05-02 08:28:34 UTC</createdTime>
+<generatorID>F05AE03B-0766-3669-024C-79F694891486</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="3ECBAE5D-8F8E-EC6C-5696-87C799C21BEE"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

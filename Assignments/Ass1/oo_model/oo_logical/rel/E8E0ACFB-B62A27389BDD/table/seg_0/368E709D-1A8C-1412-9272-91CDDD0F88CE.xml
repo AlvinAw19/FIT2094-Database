@@ -1,0 +1,120 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="368E709D-1A8C-1412-9272-91CDDD0F88CE" name="ADDRESS">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-05-02 08:28:34 UTC</createdTime>
+<generatorID>6CE65DD2-2A37-8585-9D48-4BA8BB5A357E</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="adr_id" id="A524036D-E612-96D9-20DD-04196273B47C">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-05-02 08:28:34 UTC</createdTime>
+<commentInRDBMS><![CDATA[Unique Identifier for address (surrogate PK)]]></commentInRDBMS>
+<generatorID>4F629B44-EF60-7E58-D263-1215BD5D4D26</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,7,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="adr_street" id="C72D0581-5FB3-C3E8-73E7-D9AE9EBEA361">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-05-02 08:28:34 UTC</createdTime>
+<commentInRDBMS><![CDATA[street]]></commentInRDBMS>
+<generatorID>33E3349E-92FC-E0AD-4021-2EFF83C005DF</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>40</dataTypeSize>
+<ownDataTypeParameters>40,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="adr_town" id="781B0EA5-156A-0BF0-C5EA-5416EA68E3EF">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-05-02 08:28:34 UTC</createdTime>
+<commentInRDBMS><![CDATA[town]]></commentInRDBMS>
+<generatorID>0759526A-8FA6-1B9B-8DB2-27BFB0FAA61F</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30</dataTypeSize>
+<ownDataTypeParameters>30,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="adr_postcode" id="AF4C87F8-1224-AE85-8D22-EC5C8DE758EB">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-05-02 08:28:34 UTC</createdTime>
+<commentInRDBMS><![CDATA[postcode]]></commentInRDBMS>
+<generatorID>153B8EA4-9414-315B-B0B2-37180BE87894</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>7</dataTypeSize>
+<ownDataTypeParameters>7,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="country_code" id="4D64DA38-3134-2496-52A2-85ED50DCB54F">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-05-02 08:28:34 UTC</createdTime>
+<commentInRDBMS><![CDATA[country code]]></commentInRDBMS>
+<generatorID>CBB8DE1C-BA46-8511-173B-4980933779A4</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>3</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="E6E70CB1-4E05-4376-1FE4-AC86064DBAAB" referredColumn="1D1F77C5-0B1A-7811-D78E-92E582E6ECDE"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="EFDAFD91-240A-59A7-1322-A309303BE5E4" name="ADDRESS_PK">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-05-02 08:28:34 UTC</createdTime>
+<generatorID>8FDE1A21-D04B-1E55-84C0-7C5064EC089C</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="A524036D-E612-96D9-20DD-04196273B47C"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="45C0D907-3D46-924C-C686-51EE2504D672" name="ADDRESS_NK">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-05-02 08:28:34 UTC</createdTime>
+<generatorID>E019D717-5258-85EC-B479-40DB61DC940C</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="781B0EA5-156A-0BF0-C5EA-5416EA68E3EF"/>
+<colUsage columnID="4D64DA38-3134-2496-52A2-85ED50DCB54F"/>
+<colUsage columnID="AF4C87F8-1224-AE85-8D22-EC5C8DE758EB"/>
+<colUsage columnID="C72D0581-5FB3-C3E8-73E7-D9AE9EBEA361"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="1D7C20EE-17C7-1DC3-E5A4-0A01B3D56BE7" name="country_address">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-05-02 08:28:34 UTC</createdTime>
+<generatorID>95ACA564-B464-F1C7-4FC6-4D0A92CC5E64</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="4D64DA38-3134-2496-52A2-85ED50DCB54F"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

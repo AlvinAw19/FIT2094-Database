@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="494A4E05-3C5F-FEF8-5D0C-5D82D6DA9C68" containerWithKeyObject="48EC4D4C-0F5B-A367-01CC-081203F68A7E" localFKIndex="D4CE76E9-6B72-F89D-B924-133E8B3EBF52" name="operator_ship_fk">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-05-02 08:28:34 UTC</createdTime>
+<generatorID>C371D944-3192-DB69-0F3D-9F3C5F094688</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<referredTableLongName>OPERATOR</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>B87F82C5-0DFD-5E9D-18C4-C0F0C64BFF8D</referredTableID>
+<keyObject>39B05722-3534-0006-472E-0F7F0B1D6202</keyObject>
+<referredKeyID>39B05722-3534-0006-472E-0F7F0B1D6202</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>op_id</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

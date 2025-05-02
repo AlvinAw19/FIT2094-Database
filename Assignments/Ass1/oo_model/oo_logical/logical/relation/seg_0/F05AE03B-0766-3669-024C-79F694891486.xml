@@ -1,0 +1,21 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="passenger_passengerguardian_fk" directorySegmentName="seg_0" id="F05AE03B-0766-3669-024C-79F694891486">
+<createdBy>Alvin Aw</createdBy>
+<createdTime>2025-05-02 08:22:56 UTC</createdTime>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="E8E0ACFB-6C64-43E6-B673-B62A27389BDD" value="true"/>
+</engineerTo>
+<targetPk>E1688002-A6EC-0CBD-7426-06EDA9197B1E</targetPk>
+<identifying>false</identifying>
+<nameOnSource>guardian of</nameOnSource>
+<nameOnTarget> </nameOnTarget>
+<optionalSource>true</optionalSource>
+<optionalTarget>true</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>4488D2ED-54CC-18FD-5D12-9F1157114D64</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>4488D2ED-54CC-18FD-5D12-9F1157114D64</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

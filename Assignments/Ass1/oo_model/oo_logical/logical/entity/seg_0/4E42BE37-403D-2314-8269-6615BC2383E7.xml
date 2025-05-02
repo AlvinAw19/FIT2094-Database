@@ -84,7 +84,7 @@
 <dataTypePrecision>5</dataTypePrecision>
 <ownDataTypeParameters>,5,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="operator_id" id="F0EE618E-A32A-FFED-1FBE-8D066532E16B">
+<Attribute name="op_id" id="F0EE618E-A32A-FFED-1FBE-8D066532E16B">
 <createdBy>Alvin Aw</createdBy>
 <createdTime>2025-04-29 16:57:16 UTC</createdTime>
 <commentInRDBMS><![CDATA[operator ID]]></commentInRDBMS>
