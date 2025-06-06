@@ -73,7 +73,8 @@ COMMENT ON COLUMN competitor.comp_phone IS
 
 ALTER TABLE competitor ADD CONSTRAINT competitor_pk PRIMARY KEY ( comp_no );
 
-ALTER TABLE competitor ADD CONSTRAINT competitor_nk UNIQUE (comp_email, comp_phone);
+ALTER TABLE competitor ADD CONSTRAINT competitor_email_uk UNIQUE (comp_email);
+ALTER TABLE competitor ADD CONSTRAINT competitor_phone_uk UNIQUE (comp_phone);
 
 --ENTRY
 CREATE TABLE entry (
@@ -92,13 +93,13 @@ COMMENT ON COLUMN entry.entry_no IS
     'Entry Number (Unique only within an event)';
 
 COMMENT ON COLUMN entry.entry_starttime IS
-    'The entrant''s start time (time only), stored using the format of hh24:mi:ss';
+    'The entrant''s start time (time only), stored in DATE format as hh24:mi:ss';
 
 COMMENT ON COLUMN entry.entry_finishtime IS
-    'The entrant''s finish time (time only), stored using the format of hh24:mi:ss';
+    'The entrant''s finish time (time only), stored in DATE format as hh24:mi:ss';
 
 COMMENT ON COLUMN entry.entry_elapsedtime IS
-    'The time the entrant took to complete the event, stored using the format of hh24:mi:ss';
+    'The time the entrant took to complete the event, stored in DATE format as hh24:mi:ss';
 
 COMMENT ON COLUMN entry.comp_no IS
     'Competitor Number';
