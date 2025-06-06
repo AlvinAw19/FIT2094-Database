@@ -40,29 +40,40 @@ CREATE TABLE competitor (
     comp_phone      CHAR(10) NOT NULL
 );
 
+
+ALTER TABLE competitor
+    ADD CONSTRAINT chk_comp_gender CHECK (comp_gender in ('M', 'F', 'U'));
+
+ALTER TABLE competitor
+    ADD CONSTRAINT chk_comp_unistatus CHECK (comp_unistatus in ('Y', 'N'));
+
 COMMENT ON COLUMN competitor.comp_no IS 
-    'Competitor Number';
+    'Unique identifier for a competitor';
 
 COMMENT ON COLUMN competitor.comp_fname IS
-    'Competitor First Name';
+    'Competitor''s First Name';
 
 COMMENT ON COLUMN competitor.comp_lname IS
-    'Competitor Last Name';
+    'Competitor''s Last Name';
 
-COMMENT ON COLUMN competitor.comp_gender IS
-    'Competitor Gender';
+COMMENT ON COLUMN competitor.comp_gender IS 
+    'Competitor''s Gender (''M'' for male, ''F'' for female, or ''U'' for ''Undisclosed'')';
 
 COMMENT ON COLUMN competitor.comp_dob IS
-    'Competitor Date of Birth';
+    'Competitor''s Date of Birth';
 
 COMMENT ON COLUMN competitor.comp_email IS
-    'Competitor Email Address';
+    'Competitor''s Email - unique for each competitor';
 
 COMMENT ON COLUMN competitor.comp_unistatus IS
-    'Competitor University Status';
+    'Competitor is a University Student or Staff (''Y'' for Yes or''N'' for No)';
 
 COMMENT ON COLUMN competitor.comp_phone IS
-    'Competitor Phone Number';
+    'Competitor''s Phone Number - unique for each competitor';
+
+ALTER TABLE competitor ADD CONSTRAINT competitor_pk PRIMARY KEY ( comp_no );
+
+ALTER TABLE competitor ADD CONSTRAINT competitor_nk UNIQUE (comp_email, comp_phone);
 
 --ENTRY
 CREATE TABLE entry (
@@ -76,20 +87,18 @@ CREATE TABLE entry (
     char_id             NUMBER(3)
 );
 
-COMMENT ON COLUMN entry.event_id IS
-    'Event Identifier';
 
 COMMENT ON COLUMN entry.entry_no IS
-    'Entry Number';
+    'Entry Number (Unique only within an event)';
 
 COMMENT ON COLUMN entry.entry_starttime IS
-    'Entry Start Time';
+    'The entrant''s start time (time only), stored using the format of hh24:mi:ss';
 
 COMMENT ON COLUMN entry.entry_finishtime IS
-    'Entry Finish Time';
+    'The entrant''s finish time (time only), stored using the format of hh24:mi:ss';
 
 COMMENT ON COLUMN entry.entry_elapsedtime IS
-    'Entry Elapsed Time';
+    'The time the entrant took to complete the event, stored using the format of hh24:mi:ss';
 
 COMMENT ON COLUMN entry.comp_no IS
     'Competitor Number';
@@ -100,6 +109,9 @@ COMMENT ON COLUMN entry.team_id IS
 COMMENT ON COLUMN entry.char_id IS
     'Charity Identifier';
 
+
+ALTER TABLE entry ADD CONSTRAINT entry_pk PRIMARY KEY (event_id, entry_no);
+
 --TEAM
 CREATE TABLE team (
     team_id     NUMBER(3) NOT NULL,
@@ -109,8 +121,9 @@ CREATE TABLE team (
     entry_no    NUMBER(5) NOT NULL
 );
 
+
 COMMENT ON COLUMN team.team_id IS
-    'Team Identifier';
+    'Team Identifier (Unique)';
 
 COMMENT ON COLUMN team.team_name IS
     'Team Name';
@@ -123,8 +136,37 @@ COMMENT ON COLUMN team.event_id IS
 
 COMMENT ON COLUMN team.entry_no IS
     'Entry Number';
+
     
+ALTER TABLE team ADD CONSTRAINT team_pk PRIMARY KEY ( team_id );
+
+ALTER TABLE team ADD CONSTRAINT team_nk UNIQUE (team_name, carn_date);
 
 -- Add all missing FK Constraints below here
+
+ALTER TABLE team
+    ADD CONSTRAINT entry_team_fk FOREIGN KEY (event_id, entry_no)
+        REFERENCES entry (event_id, entry_no);
+
+ALTER TABLE team
+    ADD CONSTRAINT carnival_team_fk FOREIGN KEY (carn_date)
+        REFERENCES carnival (carn_date);
+
+ALTER TABLE entry
+    ADD CONSTRAINT comp_entry_fk FOREIGN KEY (comp_no)
+        REFERENCES competitor (comp_no);
+
+ALTER TABLE entry
+    ADD CONSTRAINT charity_entry_fk FOREIGN KEY (char_id)
+        REFERENCES charity (char_id);
+
+ALTER TABLE entry
+    ADD CONSTRAINT event_entry_fk FOREIGN KEY (event_id)
+        REFERENCES event (event_id);
+
+ALTER TABLE entry
+    ADD CONSTRAINT team_entry_fk FOREIGN KEY (team_id)
+        REFERENCES team (team_id);
+
 spool OFF
 set echo off
