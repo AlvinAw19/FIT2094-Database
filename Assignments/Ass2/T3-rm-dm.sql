@@ -154,3 +154,45 @@ AND event_id = (SELECT e.event_id
 
 COMMIT;
 
+-- (c)
+-- Jackson changes to 5K run and new charity
+-- First remove from 10K event
+DELETE FROM entry 
+WHERE comp_no = (SELECT comp_no FROM competitor WHERE comp_phone = '0422412524')
+AND event_id = (SELECT e.event_id 
+                FROM event e 
+                JOIN carnival c ON e.carn_date = c.carn_date
+                JOIN eventtype et ON e.eventtype_code = et.eventtype_code
+                WHERE c.carn_name = 'RM Winter Series Caulfield 2025'
+                AND et.eventtype_code = '10K');
+
+-- Add to 5K event with new charity
+INSERT INTO entry (
+    event_id,
+    entry_no,
+    comp_no,
+    char_id,
+    team_id
+) VALUES (
+    (SELECT e.event_id 
+     FROM event e 
+     JOIN carnival c ON e.carn_date = c.carn_date
+     JOIN eventtype et ON e.eventtype_code = et.eventtype_code
+     WHERE c.carn_name = 'RM Winter Series Caulfield 2025'
+     AND et.eventtype_code = '5K'),
+    (SELECT NVL(MAX(entry_no), 0) + 1 
+     FROM entry 
+     WHERE event_id = (SELECT e.event_id 
+                      FROM event e 
+                      JOIN carnival c ON e.carn_date = c.carn_date
+                      JOIN eventtype et ON e.eventtype_code = et.eventtype_code
+                      WHERE c.carn_name = 'RM Winter Series Caulfield 2025'
+                      AND et.eventtype_code = '5K')),
+    (SELECT comp_no FROM competitor WHERE comp_phone = '0422412524'),
+    (SELECT char_id FROM charity WHERE char_name = 'Beyond Blue'),
+    (SELECT team_id FROM team WHERE team_name = 'Super Runners' 
+     AND carn_date = (SELECT carn_date FROM carnival WHERE carn_name = 'RM Winter Series Caulfield 2025'))
+);
+
+COMMIT;
+
