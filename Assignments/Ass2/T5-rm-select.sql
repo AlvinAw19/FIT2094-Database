@@ -98,4 +98,36 @@ ORDER BY et.eventtype_desc, comp.comp_no;
 -- ENSURE that your query is formatted and has a semicolon
 -- (;) at the end of this answer
 
+SELECT
+    c.carn_name AS "Carnival Name",
+    TO_CHAR(c.carn_date, 'DD-Mon-YYYY') AS "Carnival Date",
+    et.eventtype_desc AS "Event Description",
+    CASE 
+        WHEN COUNT(e.entry_no) = 0 THEN 'Not offered' 
+        ELSE LPAD(TO_CHAR(COUNT(e.entry_no)), 25)    
+    END AS "Number of Entries",
 
+    CASE 
+        WHEN COUNT(e.entry_no) = 0 THEN ' '   
+        ELSE LPAD(TO_CHAR(ROUND(100 * COUNT(e.entry_no) / total.total_entries)), 25)
+    END AS "% of Carnival Entries"
+FROM
+    carnival c
+JOIN event ev ON c.carn_date = ev.carn_date
+JOIN eventtype et ON ev.eventtype_code = et.eventtype_code
+LEFT JOIN entry e ON ev.event_id = e.event_id
+JOIN (
+    SELECT ev.carn_date, COUNT(e.entry_no) AS total_entries
+    FROM event ev
+    JOIN entry e ON ev.event_id = e.event_id
+    GROUP BY ev.carn_date
+) total ON c.carn_date = total.carn_date
+GROUP BY
+    c.carn_name,
+    c.carn_date,
+    et.eventtype_desc,
+    total.total_entries
+ORDER BY
+    c.carn_date,
+    COUNT(e.entry_no) DESC,
+    et.eventtype_desc;
