@@ -196,3 +196,38 @@ INSERT INTO entry (
 
 COMMIT;
 
+--(d)
+-- Keith withdraws and team is disbanded
+
+-- First, remove Jackson Bull from the team by setting his team_id to NULL
+UPDATE entry SET team_id = NULL
+WHERE comp_no = (SELECT comp_no FROM competitor WHERE comp_phone = '0422412524')
+AND team_id = (SELECT team_id FROM team 
+               WHERE team_name = 'Super Runners' 
+               AND carn_date = (SELECT carn_date FROM carnival 
+                               WHERE carn_name = 'RM Winter Series Caulfield 2025'));
+
+-- Second, remove Keith Rose from the team by setting his team_id to NULL
+UPDATE entry SET team_id = NULL
+WHERE comp_no = (SELECT comp_no FROM competitor WHERE comp_phone = '0422141112')
+AND team_id = (SELECT team_id FROM team 
+               WHERE team_name = 'Super Runners' 
+               AND carn_date = (SELECT carn_date FROM carnival 
+                               WHERE carn_name = 'RM Winter Series Caulfield 2025'));
+
+-- Now delete Keith Rose's entry completely
+DELETE FROM entry
+WHERE comp_no = (SELECT comp_no FROM competitor WHERE comp_phone = '0422141112')
+AND event_id = (SELECT e.event_id 
+                FROM event e 
+                JOIN carnival c ON e.carn_date = c.carn_date
+                JOIN eventtype et ON e.eventtype_code = et.eventtype_code
+                WHERE c.carn_name = 'RM Winter Series Caulfield 2025'
+                AND et.eventtype_code = '10K');
+
+-- Finally, delete the now-empty team
+DELETE FROM team 
+WHERE team_name = 'Super Runners' 
+AND carn_date = (SELECT carn_date FROM carnival WHERE carn_name = 'RM Winter Series Caulfield 2025');
+
+COMMIT;
