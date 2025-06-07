@@ -12,9 +12,6 @@
 */
 
 /* drop table statements - do not remove*/
-SET ECHO ON
-SPOOL assignment2_task1_output.txt
-
 
 DROP TABLE competitor CASCADE CONSTRAINTS PURGE;
 
@@ -168,6 +165,3 @@ ALTER TABLE entry
 ALTER TABLE entry
     ADD CONSTRAINT team_entry_fk FOREIGN KEY (team_id)
         REFERENCES team (team_id);
-
-spool OFF
-set echo off
