@@ -38,3 +38,89 @@ FROM
     competitor;
 
 --(b)
+DROP TABLE entry_charity CASCADE CONSTRAINTS PURGE;
+
+-- Create the new junction table
+CREATE TABLE entry_charity (
+    event_id NUMBER(6) NOT NULL,
+    entry_no NUMBER(5) NOT NULL,
+    char_id NUMBER(3) NOT NULL,
+    ec_percentage NUMBER(3) NOT NULL,
+    CONSTRAINT entry_charity_pk PRIMARY KEY (event_id, entry_no, char_id),
+    CONSTRAINT entry_charity_entry_fk FOREIGN KEY (event_id, entry_no)
+        REFERENCES entry(event_id, entry_no),
+    CONSTRAINT entry_charity_charity_fk FOREIGN KEY (char_id)
+        REFERENCES charity(char_id),
+    CONSTRAINT entry_charity_percent_chk CHECK (ec_percentage BETWEEN 0 AND 100)
+);
+
+-- Add comments
+COMMENT ON TABLE entry_charity IS
+    'Links entries to multiple charities with percentage allocations';
+COMMENT ON COLUMN entry_charity.event_id IS
+    'Event identifier';
+COMMENT ON COLUMN entry_charity.entry_no IS
+    'Entry number';
+COMMENT ON COLUMN entry_charity.char_id IS
+    'Charity identifier';
+COMMENT ON COLUMN entry_charity.ec_percentage IS
+    'Percentage of funds allocated to this charity (0-100)';
+
+-- Migrate existing single-charity assignments
+INSERT INTO entry_charity (event_id, entry_no, char_id, ec_percentage)
+SELECT event_id, entry_no, char_id, 100
+FROM entry
+WHERE char_id IS NOT NULL;
+
+-- Remove the old charity column
+ALTER TABLE entry DROP COLUMN char_id;
+
+-- Add Jackson Bull's multiple charity support
+-- First delete any existing entries for Jackson Bull in this event
+DELETE FROM entry_charity 
+WHERE (event_id, entry_no) IN (
+    SELECT e.event_id, e.entry_no
+    FROM entry e
+    JOIN competitor comp ON e.comp_no = comp.comp_no
+    JOIN event ev ON e.event_id = ev.event_id
+    JOIN carnival c ON ev.carn_date = c.carn_date
+    WHERE comp.comp_phone = '0422412524'
+    AND c.carn_name = 'RM Winter Series Caulfield 2025'
+    AND ev.eventtype_code = '5K'
+);
+
+-- Now insert the new allocations
+-- RSPCA 70%
+INSERT INTO entry_charity (event_id, entry_no, char_id, ec_percentage)
+VALUES (
+    (SELECT e.event_id 
+     FROM event e 
+     JOIN carnival c ON e.carn_date = c.carn_date
+     WHERE c.carn_name = 'RM Winter Series Caulfield 2025'
+     AND e.eventtype_code = '5K'),
+    (SELECT entry_no 
+     FROM entry e 
+     JOIN competitor comp ON e.comp_no = comp.comp_no
+     WHERE comp.comp_phone = '0422412524'),
+    (SELECT char_id FROM charity WHERE char_name = 'RSPCA'),
+    70
+);
+
+-- Beyond Blue 30%
+INSERT INTO entry_charity (event_id, entry_no, char_id, ec_percentage)
+VALUES (
+    (SELECT e.event_id 
+     FROM event e 
+     JOIN carnival c ON e.carn_date = c.carn_date
+     WHERE c.carn_name = 'RM Winter Series Caulfield 2025'
+     AND e.eventtype_code = '5K'),
+    (SELECT entry_no 
+     FROM entry e 
+     JOIN competitor comp ON e.comp_no = comp.comp_no
+     WHERE comp.comp_phone = '0422412524'),
+    (SELECT char_id FROM charity WHERE char_name = 'Beyond Blue'),
+    30
+);
+
+COMMIT;
+
