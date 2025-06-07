@@ -58,15 +58,36 @@ WHERE t.team_name IN (
 ORDER BY t.team_name, t.carn_date;
 
 
-
-
-
-
 /* (b) */
 -- PLEASE PLACE REQUIRED SQL SELECT STATEMENT FOR THIS PART HERE
 -- ENSURE that your query is formatted and has a semicolon
 -- (;) at the end of this answer
 
+SELECT 
+    et.eventtype_desc AS "Event",
+    c.carn_name || ' held ' || TO_CHAR(c.carn_date, 'Dy DD-Mon-YYYY') AS "Carnival",
+    TO_CHAR(e.entry_elapsedtime, 'HH24:MI:SS') AS "Current Record",
+    TO_CHAR(comp.comp_no, 'FM00000') || ' ' || comp.comp_fname || ' ' || comp.comp_lname AS "Competitor No and Name",
+    FLOOR(MONTHS_BETWEEN(ev.carn_date, comp.comp_dob) / 12) AS "Age at Carnival"
+FROM (
+    SELECT e.event_id, e.entry_no, e.entry_elapsedtime
+    FROM entry e
+    JOIN event ev ON e.event_id = ev.event_id
+    WHERE e.entry_elapsedtime IS NOT NULL
+    AND (ev.eventtype_code, e.entry_elapsedtime) IN (
+        SELECT ev2.eventtype_code, MIN(e2.entry_elapsedtime)
+        FROM entry e2
+        JOIN event ev2 ON e2.event_id = ev2.event_id
+        WHERE e2.entry_elapsedtime IS NOT NULL
+        GROUP BY ev2.eventtype_code
+    )
+) fastest
+JOIN entry e ON fastest.event_id = e.event_id AND fastest.entry_no = e.entry_no
+JOIN event ev ON e.event_id = ev.event_id
+JOIN eventtype et ON ev.eventtype_code = et.eventtype_code
+JOIN carnival c ON ev.carn_date = c.carn_date
+JOIN competitor comp ON e.comp_no = comp.comp_no
+ORDER BY et.eventtype_desc, comp.comp_no;
 
 
 
