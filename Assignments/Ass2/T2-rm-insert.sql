@@ -90,7 +90,7 @@ VALUES (1, 2,
 
 -- Carnival 1 - Event 2 (10K) - 2 entries
 INSERT INTO entry (event_id, entry_no, entry_starttime, entry_finishtime, entry_elapsedtime, comp_no, char_id)
-VALUES (2, 1, 
+VALUES (1, 1, 
         TO_DATE('22-SEP-2024 08:30:00', 'DD-MON-YYYY HH24:MI:SS'), 
         TO_DATE('22-SEP-2024 08:55:25', 'DD-MON-YYYY HH24:MI:SS'),
         TO_DATE('00:25:25', 'HH24:MI:SS'),
@@ -245,7 +245,7 @@ VALUES (1, 5,
         14, 3); -- Noah Harris
 
 INSERT INTO entry (event_id, entry_no, entry_starttime, entry_finishtime, entry_elapsedtime, comp_no, char_id)
-VALUES (2, 2, 
+VALUES (1, 2, 
         TO_DATE('22-SEP-2024 08:30:00', 'DD-MON-YYYY HH24:MI:SS'), 
         TO_DATE('22-SEP-2024 08:58:10', 'DD-MON-YYYY HH24:MI:SS'),
         TO_DATE('00:28:10', 'HH24:MI:SS'),
