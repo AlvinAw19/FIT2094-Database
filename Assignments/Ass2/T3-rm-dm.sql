@@ -21,10 +21,136 @@ DROP SEQUENCE team_seq;
 CREATE SEQUENCE team_seq START WITH 100 INCREMENT BY 5;
 
 --(b)
+-- Record two competitors and create team
+INSERT INTO competitor (
+    comp_no,
+    comp_fname,
+    comp_lname,
+    comp_gender,
+    comp_dob,
+    comp_email,
+    comp_unistatus,
+    comp_phone
+) VALUES (
+    competitor_seq.NEXTVAL,
+    'Keith',
+    'Rose',
+    'M',
+    TO_DATE('1995-08-15', 'YYYY-MM-DD'),
+    'keith.rose@monash.edu',
+    'Y',
+    '0422141112'
+);
 
+INSERT INTO competitor (
+    comp_no,
+    comp_fname,
+    comp_lname,
+    comp_gender,
+    comp_dob,
+    comp_email,
+    comp_unistatus,
+    comp_phone
+) VALUES (
+    competitor_seq.NEXTVAL,
+    'Jackson',
+    'Bull',
+    'M',
+    TO_DATE('1997-03-22', 'YYYY-MM-DD'),
+    'jackson.bull@monash.edu',
+    'Y',
+    '0422412524'
+);
 
+-- Get carnival date for RM WINTER SERIES CAULFIELD 2025 (exact case)
+INSERT INTO entry (
+    event_id,
+    entry_no,
+    comp_no,
+    char_id
+) VALUES (
+    (SELECT e.event_id 
+     FROM event e 
+     JOIN carnival c ON e.carn_date = c.carn_date
+     JOIN eventtype et ON e.eventtype_code = et.eventtype_code
+     WHERE c.carn_name = 'RM Winter Series Caulfield 2025'
+     AND et.eventtype_code = '10K'),
+    (SELECT NVL(MAX(entry_no), 0) + 1 
+     FROM entry 
+     WHERE event_id = (SELECT e.event_id 
+                      FROM event e 
+                      JOIN carnival c ON e.carn_date = c.carn_date
+                      JOIN eventtype et ON e.eventtype_code = et.eventtype_code
+                      WHERE c.carn_name = 'RM Winter Series Caulfield 2025'
+                      AND et.eventtype_code = '10K')),
+    (SELECT comp_no FROM competitor WHERE comp_phone = '0422141112'),
+    (SELECT char_id FROM charity WHERE char_name = 'Salvation Army')
+);
 
---(c)
+INSERT INTO entry (
+    event_id,
+    entry_no,
+    comp_no,
+    char_id
+) VALUES (
+    (SELECT e.event_id 
+     FROM event e 
+     JOIN carnival c ON e.carn_date = c.carn_date
+     JOIN eventtype et ON e.eventtype_code = et.eventtype_code
+     WHERE c.carn_name = 'RM Winter Series Caulfield 2025'
+     AND et.eventtype_code = '10K'),
+    (SELECT NVL(MAX(entry_no), 0) + 1 
+     FROM entry 
+     WHERE event_id = (SELECT e.event_id 
+                      FROM event e 
+                      JOIN carnival c ON e.carn_date = c.carn_date
+                      JOIN eventtype et ON e.eventtype_code = et.eventtype_code
+                      WHERE c.carn_name = 'RM Winter Series Caulfield 2025'
+                      AND et.eventtype_code = '10K')),
+    (SELECT comp_no FROM competitor WHERE comp_phone = '0422412524'),
+    (SELECT char_id FROM charity WHERE char_name = 'RSPCA')
+);
 
+-- Create team (Super Runners) with Keith as leader
+INSERT INTO team (
+    team_id,
+    team_name,
+    carn_date,
+    event_id,
+    entry_no
+) VALUES (
+    team_seq.NEXTVAL,
+    'Super Runners',
+    (SELECT carn_date FROM carnival WHERE carn_name = 'RM Winter Series Caulfield 2025'),
+    (SELECT e.event_id 
+     FROM event e 
+     JOIN carnival c ON e.carn_date = c.carn_date
+     JOIN eventtype et ON e.eventtype_code = et.eventtype_code
+     WHERE c.carn_name = 'RM Winter Series Caulfield 2025'
+     AND et.eventtype_code = '10K'),
+    (SELECT entry_no 
+     FROM entry 
+     WHERE comp_no = (SELECT comp_no FROM competitor WHERE comp_phone = '0422141112')
+     AND event_id = (SELECT e.event_id 
+                    FROM event e 
+                    JOIN carnival c ON e.carn_date = c.carn_date
+                    JOIN eventtype et ON e.eventtype_code = et.eventtype_code
+                    WHERE c.carn_name = 'RM Winter Series Caulfield 2025'
+                    AND et.eventtype_code = '10K'))
+);
 
---(d)
+-- Assign team members
+UPDATE entry SET team_id = team_seq.CURRVAL 
+WHERE comp_no IN (
+    SELECT comp_no FROM competitor 
+    WHERE comp_phone IN ('0422141112', '0422412524')
+)
+AND event_id = (SELECT e.event_id 
+                FROM event e 
+                JOIN carnival c ON e.carn_date = c.carn_date
+                JOIN eventtype et ON e.eventtype_code = et.eventtype_code
+                WHERE c.carn_name = 'RM Winter Series Caulfield 2025'
+                AND et.eventtype_code = '10K');
+
+COMMIT;
+
