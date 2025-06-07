@@ -22,7 +22,7 @@
 -- Student Name: Aw Shen Yang
 
 SELECT JSON_OBJECT(
-    'team_id' VALUE t.team_id,
+    '_id' VALUE t.team_id,
     'carn_name' VALUE c.carn_name,
     'carn_date' VALUE TO_CHAR(c.carn_date, 'DD-Mon-YYYY'),
     'team_name' VALUE t.team_name,
