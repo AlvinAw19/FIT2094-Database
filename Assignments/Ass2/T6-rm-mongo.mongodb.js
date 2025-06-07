@@ -175,6 +175,16 @@ db.run_teams.find();
 // ENSURE that your query is formatted and has a semicolon
 // (;) at the end of this answer
 // 6(c)
+db.run_teams.find(
+    { "team_members.event_type": { $in: ["5 Km Run", "10 Km Run"] } },
+    {
+        _id: 0,
+        carn_date: 1,
+        carn_name: 1,
+        team_name: 1,
+        team_leader: 1
+    }
+);
 
 
 
