@@ -196,12 +196,31 @@ db.run_teams.find(
 
 
 // (i) Add new team
-
+db.run_teams.insertOne({
+    _id: 66,
+    carn_name: "RM WINTER SERIES CAULFIELD 2025",
+    carn_date: "29-Jun-2025",
+    team_name: "The Great Runners",
+    team_leader: "Jackson Bull",
+    team_no_of_member: 1,
+    team_members: [
+        {
+            competitor_name: "Jackson Bull",
+            competitor_phone: "0422412524",
+            event_type: "5 Km Run",
+            entry_no: 99,
+            starttime: "09:00:00",
+            finishtime: "09:30:00",
+            elapsedtime: "00:30:00"
+        }
+    ]
+});
 
 
 
 
 // Illustrate/confirm changes made
+db.run_teams.find({ team_name: "The Great Runners" });
 
 
 
