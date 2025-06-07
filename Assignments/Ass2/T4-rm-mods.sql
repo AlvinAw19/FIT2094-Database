@@ -124,3 +124,17 @@ VALUES (
 
 COMMIT;
 
+-- Show table structure changes
+DESC entry;
+DESC entry_charity;
+
+-- Show sample data 
+SELECT e.event_id, e.entry_no, 
+       comp.comp_fname || ' ' || comp.comp_lname AS competitor,
+       ch.char_name AS charity,
+       ec.ec_percentage || '%' AS percentage
+FROM entry_charity ec
+JOIN entry e ON ec.event_id = e.event_id AND ec.entry_no = e.entry_no
+JOIN competitor comp ON e.comp_no = comp.comp_no
+JOIN charity ch ON ec.char_id = ch.char_id
+ORDER BY e.event_id, e.entry_no, ec.ec_percentage DESC;
