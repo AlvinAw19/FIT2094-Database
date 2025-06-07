@@ -215,6 +215,11 @@ AND team_id = (SELECT team_id FROM team
                AND carn_date = (SELECT carn_date FROM carnival 
                                WHERE carn_name = 'RM Winter Series Caulfield 2025'));
 
+-- Now that no entries reference the team, it's safe to delete the team
+DELETE FROM team 
+WHERE team_name = 'Super Runners' 
+AND carn_date = (SELECT carn_date FROM carnival WHERE carn_name = 'RM Winter Series Caulfield 2025');
+
 -- Now delete Keith Rose's entry completely
 DELETE FROM entry
 WHERE comp_no = (SELECT comp_no FROM competitor WHERE comp_phone = '0422141112')
@@ -224,10 +229,5 @@ AND event_id = (SELECT e.event_id
                 JOIN eventtype et ON e.eventtype_code = et.eventtype_code
                 WHERE c.carn_name = 'RM Winter Series Caulfield 2025'
                 AND et.eventtype_code = '10K');
-
--- Finally, delete the now-empty team
-DELETE FROM team 
-WHERE team_name = 'Super Runners' 
-AND carn_date = (SELECT carn_date FROM carnival WHERE carn_name = 'RM Winter Series Caulfield 2025');
-
+                
 COMMIT;
