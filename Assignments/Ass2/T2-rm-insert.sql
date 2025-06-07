@@ -215,12 +215,8 @@ INSERT INTO entry (event_id, entry_no, comp_no)
 VALUES (12, 2, 12); -- Leo Jackson (registered but didn't run)
 
 -- Add additional entries for Coyotes team in event 5 (21K)
-INSERT INTO entry (event_id, entry_no, entry_starttime, entry_finishtime, entry_elapsedtime, comp_no)
-VALUES (5, 2, 
-        TO_DATE('05-OCT-2024 08:00:00', 'DD-MON-YYYY HH24:MI:SS'), 
-        TO_DATE('05-OCT-2024 09:07:15', 'DD-MON-YYYY HH24:MI:SS'),
-        TO_DATE('01:07:15', 'HH24:MI:SS'),
-        11); -- Karen Thomas (team Coyotes)
+INSERT INTO entry (event_id, entry_no, comp_no)
+VALUES (5, 2, 11); -- Karen Thomas (team Coyotes)
 
 INSERT INTO entry (event_id, entry_no, entry_starttime, entry_finishtime, entry_elapsedtime, comp_no, char_id)
 VALUES (5, 3, 
@@ -350,7 +346,7 @@ VALUES (5, 'Solo Flyers', TO_DATE('29/JUN/2025','DD/MON/YYYY'), 13, 1);
 UPDATE entry SET team_id = 1 WHERE event_id = 1 AND entry_no IN (1, 2, 3);
 
 -- Coyotes (3 members) - satisfies "teams with more than 2 members"
-UPDATE entry SET team_id = 2 WHERE event_id = 5 AND entry_no IN (1, 2, 3);
+UPDATE entry SET team_id = 2 WHERE event_id = 5 AND entry_no IN (1, 2, 3) OR entry_no IN (4,5,6);
 
 -- Other teams (single members)
 UPDATE entry SET team_id = 3 WHERE event_id = 8 AND entry_no = 1;
