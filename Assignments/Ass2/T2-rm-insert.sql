@@ -10,8 +10,6 @@
 
 
 */
-SET ECHO ON;
-SPOOL assignment2_task2_output.txt;
 
 -- Task 2 Load the COMPETITOR, ENTRY and TEAM tables with your own
 -- test data following the data requirements expressed in the brief
@@ -354,6 +352,3 @@ UPDATE entry SET team_id = 4 WHERE event_id = 10 AND entry_no = 1;
 UPDATE entry SET team_id = 5 WHERE event_id = 13 AND entry_no = 1;
 
 COMMIT;
-
-SPOOL OFF;
-SET ECHO OFF;
