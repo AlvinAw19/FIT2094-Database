@@ -227,8 +227,24 @@ db.run_teams.find({ team_name: "The Great Runners" });
 
 
 // (ii) Add new team member
+db.run_teams.updateOne(
+    { team_name: "The Great Runners" },
+    {
+        $push: {
+            team_members: {
+                competitor_name: "Steve Bull",
+                competitor_phone: "0422251427",
+                event_type: "10 Km Run",
+                entry_no: 100,
+                starttime: "10:00:00",
+                finishtime: "10:50:00",
+                elapsedtime: "00:50:00"
+            }
+        },
+        $inc: { team_no_of_member: 1 }
+    }
+);
 
 
 // Illustrate/confirm changes made
-
-
+db.run_teams.find({ team_name: "The Great Runners" });
