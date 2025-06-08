@@ -71,34 +71,16 @@ db.run_teams.insertMany([{
     "carn_date": "05-Oct-2024",
     "team_name": "Coyotes",
     "team_leader": "Ivy Taylor",
-    "team_no_of_member": 6,
+    "team_no_of_member": 4,
     "team_members": [
         {
-            "competitor_name": "Carol Williams",
-            "competitor_phone": "0433333333",
-            "event_type": "5 Km Run",
-            "entry_no": 6,
-            "starttime": "08:30:00",
-            "finishtime": "08:55:25",
-            "elapsedtime": "00:25:25"
-        },
-        {
-            "competitor_name": "Noah Harris",
-            "competitor_phone": "0445678901",
-            "event_type": "5 Km Run",
-            "entry_no": 5,
-            "starttime": "09:30:00",
-            "finishtime": "09:42:50",
-            "elapsedtime": "00:12:50"
-        },
-        {
-            "competitor_name": "Mia White",
-            "competitor_phone": "0434567890",
-            "event_type": "5 Km Run",
-            "entry_no": 4,
-            "starttime": "09:30:00",
-            "finishtime": "09:48:15",
-            "elapsedtime": "00:18:15"
+            "competitor_name": "Ivy Taylor",
+            "competitor_phone": "0499999999",
+            "event_type": "21.1 Km Half Marathon",
+            "entry_no": 1,
+            "starttime": "08:00:00",
+            "finishtime": "09:05:30",
+            "elapsedtime": "01:05:30"
         },
         {
             "competitor_name": "Leo Jackson",
@@ -119,13 +101,13 @@ db.run_teams.insertMany([{
             "elapsedtime": "-"
         },
         {
-            "competitor_name": "Ivy Taylor",
-            "competitor_phone": "0499999999",
-            "event_type": "21.1 Km Half Marathon",
+            "competitor_name": "Carol Williams",
+            "competitor_phone": "0433333333",
+            "event_type": "5 Km Run",
             "entry_no": 1,
-            "starttime": "08:00:00",
-            "finishtime": "09:05:30",
-            "elapsedtime": "01:05:30"
+            "starttime": "08:30:00",
+            "finishtime": "08:45:30",
+            "elapsedtime": "00:15:30"
         }
     ]
 },
