@@ -26,25 +26,29 @@ SELECT JSON_OBJECT(
     'carn_name' VALUE c.carn_name,
     'carn_date' VALUE TO_CHAR(c.carn_date, 'DD-Mon-YYYY'),
     'team_name' VALUE t.team_name,
-    
+
     'team_leader' VALUE (
-        SELECT TRIM(c1.comp_fname || ' ' || c1.comp_lname)
-        FROM entry e1
-        JOIN competitor c1 ON e1.comp_no = c1.comp_no
-        WHERE e1.team_id = t.team_id
-        AND e1.entry_no = (
-            SELECT MIN(e2.entry_no)
-            FROM entry e2
-            WHERE e2.team_id = t.team_id
+        SELECT leader_name
+        FROM (
+            SELECT TRIM(c1.comp_fname || ' ' || c1.comp_lname) AS leader_name
+            FROM entry e1
+            JOIN competitor c1 ON e1.comp_no = c1.comp_no
+            WHERE e1.team_id = t.team_id
+            AND e1.entry_no = (
+                SELECT MIN(e2.entry_no)
+                FROM entry e2
+                WHERE e2.team_id = t.team_id
+            )
         )
+        WHERE ROWNUM = 1
     ),
-    
+
     'team_no_of_member' VALUE (
         SELECT COUNT(*)
         FROM entry e3
         WHERE e3.team_id = t.team_id
     ),
-    
+
     'team_members' VALUE JSON_ARRAYAGG(
         JSON_OBJECT(
             'competitor_name' VALUE TRIM(NVL(c.comp_fname || ' ' || c.comp_lname, '-')),
