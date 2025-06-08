@@ -22,15 +22,19 @@ SELECT
     t.team_name,
     TO_CHAR(t.carn_date, 'DD-Mon-YYYY') AS "CARNIVAL_DATE",
     (
-        SELECT c1.comp_fname || ' ' || c1.comp_lname
-        FROM entry e1
-        JOIN competitor c1 ON e1.comp_no = c1.comp_no
-        WHERE e1.team_id = t.team_id
-        AND e1.entry_no = (
-            SELECT MIN(e2.entry_no)
-            FROM entry e2
-            WHERE e2.team_id = t.team_id
+        SELECT full_name
+        FROM (
+            SELECT c1.comp_fname || ' ' || c1.comp_lname AS full_name
+            FROM entry e1
+            JOIN competitor c1 ON e1.comp_no = c1.comp_no
+            WHERE e1.team_id = t.team_id
+            AND e1.entry_no = (
+                SELECT MIN(e2.entry_no)
+                FROM entry e2
+                WHERE e2.team_id = t.team_id
+            )
         )
+        WHERE ROWNUM = 1
     ) AS "TEAMLEADER",
     (
         SELECT COUNT(*)
@@ -56,6 +60,7 @@ WHERE t.team_name IN (
     )
 )
 ORDER BY t.team_name, t.carn_date;
+
 
 
 /* (b) */
