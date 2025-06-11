@@ -95,8 +95,8 @@ DELETE FROM entry_charity
       JOIN carnival c
     ON ev.carn_date = c.carn_date
      WHERE comp.comp_phone = '0422412524'
-       AND c.carn_name = 'RM Winter Series Caulfield 2025'
-       AND ev.eventtype_code = '5K'
+       AND UPPER(c.carn_name) = UPPER('RM Winter Series Caulfield 2025')
+       AND UPPER(ev.eventtype_code) = UPPER('5K')
 );
 
 INSERT INTO entry_charity (
@@ -109,8 +109,8 @@ INSERT INTO entry_charity (
       FROM event e
       JOIN carnival c
     ON e.carn_date = c.carn_date
-     WHERE c.carn_name = 'RM Winter Series Caulfield 2025'
-       AND e.eventtype_code = '5K'
+     WHERE UPPER(c.carn_name) = UPPER('RM Winter Series Caulfield 2025')
+       AND UPPER(e.eventtype_code) = UPPER('5K')
 ),
            (
                SELECT entry_no
@@ -122,7 +122,7 @@ INSERT INTO entry_charity (
            (
                SELECT char_id
                  FROM charity
-                WHERE char_name = 'RSPCA'
+                WHERE UPPER(char_name) = UPPER('RSPCA')
            ),
            70 );
 
@@ -136,8 +136,8 @@ INSERT INTO entry_charity (
       FROM event e
       JOIN carnival c
     ON e.carn_date = c.carn_date
-     WHERE c.carn_name = 'RM Winter Series Caulfield 2025'
-       AND e.eventtype_code = '5K'
+     WHERE UPPER(c.carn_name) = UPPER('RM Winter Series Caulfield 2025')
+       AND UPPER(e.eventtype_code) = UPPER('5K')
 ),
            (
                SELECT entry_no
@@ -149,7 +149,7 @@ INSERT INTO entry_charity (
            (
                SELECT char_id
                  FROM charity
-                WHERE char_name = 'Beyond Blue'
+                WHERE UPPER(char_name) = UPPER('Beyond Blue')
            ),
            30 );
 
