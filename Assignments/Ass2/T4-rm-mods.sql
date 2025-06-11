@@ -6,8 +6,7 @@
 
 /* Comments for your marker:
 
-
-
+Jackson Bull was inserted as a test case to demonstrate support for multiple charities with percentage allocations.
 
 */
 
