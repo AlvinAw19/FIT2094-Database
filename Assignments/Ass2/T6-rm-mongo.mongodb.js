@@ -22,8 +22,6 @@ use("saww0003");
 // (;) at the end of this answer
 
 // Drop collection
-db.getCollectionNames();
-
 db.run_teams.drop();
 
 // Create collection and insert documents
@@ -191,7 +189,7 @@ db.run_teams.insertMany([
   },
 ]);
 
-db.run_teams.find();
+db.run_teams.find({});
 
 // List all documents you added
 
@@ -207,7 +205,7 @@ db.run_teams.find(
     carn_date: 1,
     carn_name: 1,
     team_name: 1,
-    team_leader: 1,
+    "team_leader.name": 1,
   }
 );
 
