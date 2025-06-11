@@ -76,6 +76,7 @@ COMMENT ON COLUMN competitor.comp_phone IS
 ALTER TABLE competitor ADD CONSTRAINT competitor_pk PRIMARY KEY ( comp_no );
 
 ALTER TABLE competitor ADD CONSTRAINT competitor_email_uk UNIQUE ( comp_email );
+
 ALTER TABLE competitor ADD CONSTRAINT competitor_phone_uk UNIQUE ( comp_phone );
 
 --ENTRY
@@ -90,6 +91,8 @@ CREATE TABLE entry (
     char_id           NUMBER(3)
 );
 
+COMMENT ON COLUMN entry.event_id IS
+    'Event Identifier';
 
 COMMENT ON COLUMN entry.entry_no IS
     'Entry Number (Unique only within an event)';
